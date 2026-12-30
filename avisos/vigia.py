@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, 'estado.json')
-ATALAYA = 'https://pfluger68.github.io/crear/atalaya/'
+ATALAYA = 'https://pfluger68.github.io/trading/atalaya/'
 VENTANA_MAX = 6 * 3600 * 1000  # no mirar más de 6 h hacia atrás
 
 MERCADOS = {

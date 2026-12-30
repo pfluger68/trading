@@ -1,4 +1,4 @@
-# crear
+# trading
 La idea es crear cosas útiles
 
 ## Atalaya Terminal
@@ -14,6 +14,6 @@ Plataforma de gráficos en vivo para cripto (Binance), forex (Kraken) y oro, pla
 - **Análisis con Claude:** envía la imagen del gráfico, las velas de 1D, 4H y 1H, tus dibujos, las zonas y el plan. Claude responde con sesgo, zonas y operaciones, y un botón las dibuja. Con tu clave de API (se guarda solo en tu navegador y se cobra aparte, ~0,10 USD por análisis) analiza dentro de la página. Sin clave, copia el pedido para pegarlo en claude.ai.
 - **Simulador:** cuenta ficticia de 10.000 USD, compras y ventas con stop loss y take profit, cálculo de cantidad según el riesgo, e historial con estadísticas. Funciona en vivo y en repetición.
 
-Código: [`atalaya/index.html`](atalaya/index.html), un solo archivo, sin dependencias ni claves de API. Para verlo online: en GitHub, **Settings → Pages**, elige la rama y la carpeta `/ (root)`. Queda en `https://pfluger68.github.io/crear/atalaya/` (por ejemplo `.../atalaya/#XAUUSD`).
+Código: [`atalaya/index.html`](atalaya/index.html), un solo archivo, sin dependencias ni claves de API. Para verlo online: en GitHub, **Settings → Pages**, elige la rama y la carpeta `/ (root)`. Queda en `https://pfluger68.github.io/trading/atalaya/` (por ejemplo `.../atalaya/#XAUUSD`).
 
 Solo informativo, no es asesoramiento financiero.
