@@ -1,0 +1,13 @@
+{
+  // Vigía de Atalaya en Cloudflare: revisa el precio cada minuto. Pasos de instalación en README.md.
+  "name": "atalaya-avisos",
+  "main": "vigia.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "triggers": { "crons": ["* * * * *"] },
+  // Memoria del vigía (qué se avisó y hasta cuándo revisó). SQLite: entra en el plan gratis.
+  "durable_objects": { "bindings": [{ "name": "VIGIA", "class_name": "Vigia" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Vigia"] }],
+  "vars": { "GIST_OWNER": "pfluger68" }
+}

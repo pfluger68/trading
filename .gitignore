@@ -1,3 +1,4 @@
 investigacion/datos/
 __pycache__/
 avisos/estado.json
+.wrangler/
