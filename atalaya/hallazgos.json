@@ -135,7 +135,7 @@
      ],
      "tipo": "sesgo_alcista",
      "estado": "seguimiento",
-     "texto": "Sesgo alcista los 8 años, pero se debilita (≈ +5 pb desde 2024-07): no abrir ventas en esta franja. Filtrarla por tendencia o impulso del día no la mejora (B023)"
+     "texto": "Sesgo alcista los 8 años, pero se debilita (≈ +5 pb desde 2024-07): no abrir ventas en esta franja. Filtrarla por tendencia o impulso del día no la mejora (B023). En vivo, 33 días al 30-12: media +3 pb, sin confirmar"
     },
     {
      "desde": 15,
@@ -151,7 +151,7 @@
      ],
      "tipo": "evitar",
      "estado": "seguimiento",
-     "texto": "No ir en contra de la ruptura del rango 13-15 UTC (apertura de EE. UU.): en contra pierde en los dos tramos (B019)"
+     "texto": "No ir en contra de la ruptura del rango 13-15 UTC (apertura de EE. UU.): en contra pierde en los dos tramos (B019). En vivo, seguirla tampoco funcionó: 27 casos al 30-12, media −72 pb"
     }
    ],
    "caja_asia": true,

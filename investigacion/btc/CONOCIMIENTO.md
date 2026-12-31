@@ -356,6 +356,50 @@ idéntica (130 casos, +0,35R, 48 %).
 - Propuesta para el usuario (no aplicada): mantener B042 en BTC como candidata principal sin cambios; anotar en paralelo
   (sin dinero) B042 en ETH para tener más casos en vivo antes de junio, y medir el costo real de ETH en Exness.
 
+## 31-12 · Robustez de B027 a parámetros vecinos
+
+`investigacion/btc/estudio_robustez_b027.py` → `estudio_robustez_b027.json`. La regla exacta de B027 (orden stop en el extremo
+previo, solo en la dirección del retorno de 20 días, stop 0,5 ATR diario, máx. 48 h, una por día) con el extremo de ayer o de
+los últimos 2, 3 y 5 días y objetivo 3R / 5R / 7R: 12 celdas fijadas antes de mirar, sin elegir la mejor.
+Muestra 2019-07 → 2024-06 / validación 2024-07 → hoy; R neto con el costo de Exness, sin swap. "Nivel = B042": el nivel ya era el
+extremo de 20 días a favor de la SMA 200 (se sabe antes de operar); "otros": el resto.
+
+| Extremo · objetivo | n | aciertos % | R:B | R Exness | R 10 pb | t | meses + % | peor racha | azar | invertida | nivel = B042 | otros | corr. B042 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 día (ayer) · 3R | 892 / 451 | 36,4 / 36,8 | 1,87 / 1,92 | +0,03 / +0,06 | −0,01 / +0,01 | 0,6 / 0,8 | 50 / 53 | 12 / 17 | +0,01 / +0,02 | −0,05 / +0,04 | +0,22 / +0,32 | +0,00 / +0,00 | 0,62 |
+| **1 día (ayer) · 5R (B027)** | 892 / 451 | 35,3 / 35,7 | 2,26 / 2,14 | +0,13 / +0,10 | +0,09 / +0,05 | 2,1 / 1,2 | 47 / 57 | 12 / 17 | +0,03 / +0,03 | −0,01 / +0,01 | +0,43 / +0,44 | +0,08 / +0,03 | 0,68 |
+| 1 día (ayer) · 7R | 892 / 451 | 35,2 / 35,7 | 2,30 / 2,23 | +0,14 / +0,13 | +0,10 / +0,08 | 2,2 / 1,5 | 45 / 60 | 12 / 17 | +0,04 / +0,03 | +0,00 / +0,00 | +0,52 / +0,47 | +0,08 / +0,06 | 0,72 |
+| 2 días · 3R | 717 / 358 | 33,9 / 35,5 | 1,99 / 2,03 | +0,00 / +0,06 | −0,04 / +0,01 | 0,0 / 0,7 | 42 / 43 | 14 / 14 | +0,01 / +0,01 | −0,02 / −0,07 | +0,15 / +0,24 | −0,04 / −0,01 | 0,66 |
+| 2 días · 5R | 717 / 358 | 32,8 / 34,1 | 2,45 / 2,27 | +0,11 / +0,09 | +0,07 / +0,04 | 1,6 / 1,0 | 43 / 47 | 14 / 14 | +0,02 / +0,03 | +0,01 / −0,10 | +0,34 / +0,33 | +0,04 / +0,01 | 0,72 |
+| 2 días · 7R | 717 / 358 | 32,5 / 34,1 | 2,53 / 2,37 | +0,13 / +0,13 | +0,09 / +0,08 | 1,7 / 1,2 | 42 / 47 | 14 / 14 | +0,03 / +0,03 | +0,03 / −0,10 | +0,45 / +0,36 | +0,03 / +0,04 | 0,75 |
+| 3 días · 3R | 621 / 306 | 33,8 / 36,6 | 2,10 / 2,04 | +0,03 / +0,09 | −0,01 / +0,04 | 0,6 / 1,0 | 50 / 50 | 13 / 11 | +0,03 / +0,02 | +0,04 / −0,10 | +0,15 / +0,23 | −0,01 / +0,03 | 0,71 |
+| 3 días · 5R | 621 / 306 | 32,5 / 35,0 | 2,60 / 2,27 | +0,15 / +0,12 | +0,11 / +0,07 | 1,9 / 1,2 | 45 / 50 | 13 / 11 | +0,05 / +0,03 | +0,06 / −0,14 | +0,33 / +0,33 | +0,08 / +0,03 | 0,76 |
+| 3 días · 7R | 621 / 306 | 32,4 / 35,0 | 2,73 / 2,38 | +0,18 / +0,16 | +0,14 / +0,11 | 2,2 / 1,4 | 43 / 50 | 13 / 11 | +0,06 / +0,03 | +0,07 / −0,14 | +0,42 / +0,39 | +0,09 / +0,05 | 0,78 |
+| 5 días · 3R | 529 / 257 | 31,2 / 36,2 | 2,24 / 2,19 | +0,00 / +0,13 | −0,04 / +0,08 | 0,0 / 1,3 | 47 / 47 | 12 / 9 | +0,04 / +0,02 | −0,03 / −0,08 | +0,09 / +0,25 | −0,05 / +0,05 | 0,78 |
+| 5 días · 5R | 529 / 257 | 30,1 / 34,6 | 2,90 / 2,48 | +0,15 / +0,18 | +0,11 / +0,13 | 1,8 / 1,5 | 43 / 43 | 12 / 9 | +0,06 / +0,04 | −0,00 / −0,09 | +0,27 / +0,34 | +0,08 / +0,07 | 0,83 |
+| 5 días · 7R | 529 / 257 | 30,1 / 34,6 | 3,07 / 2,65 | +0,20 / +0,23 | +0,16 / +0,18 | 2,1 / 1,8 | 43 / 40 | 12 / 9 | +0,07 / +0,04 | +0,01 / −0,06 | +0,36 / +0,40 | +0,10 / +0,13 | 0,83 |
+
+- **Positiva en todas, pero débil.** 12 de 12 en la muestra (mediana +0,13R, de +0,00 a +0,20) y 12 de 12 en la validación
+  (mediana +0,12R, de +0,06 a +0,24). La elegida (ayer · 5R) no es un pico: 7R rinde algo más en las cuatro filas y 3R casi nada en la
+  muestra (+0,00 a +0,03R). Pero ninguna celda es sólida: t máximo 2,2 en la muestra y 1,8 en la validación.
+- **La invertida no la respalda.** Es ≈ 0 en la muestra (negativa solo en 5 de 12; 9 de 12 en la validación). En B042 era negativa
+  en las 36 celdas. Frente al azar gana 10 de 12 y 12 de 12, por poco (≈ +0,1R).
+- **Casi todo lo que gana es B042 disfrazada.** Cuando el nivel de ayer ya es el extremo de 20 días a favor de la SMA 200, da
+  +0,43 / +0,44R (126 / 77 casos). En los demás días, el 85 % de las operaciones, da +0,08 / +0,03R: indistinguible de cero. Cuantos
+  más días tiene el extremo, más se parece a B042 (correlación mensual de 0,68 con el de ayer a 0,83 con 5 días).
+- **La consistencia tampoco aparece:** meses positivos 42-50 % en la muestra y 40-60 % en la validación (B027: 47 / 57 %), con rachas de
+  hasta 17 pérdidas seguidas.
+- **Conclusión:** B027 no es un accidente de parámetros, pero no agrega una ventaja propia clara a B042, y hace ≈ 3,5 veces más operaciones
+  (más costo y más swap). El corte por nivel se miró después de fijar las 12 celdas: es descriptivo, no una regla nueva.
+- **Cautelas:** las celdas comparten operaciones (no son 12 pruebas independientes) y falta restar el swap (se estudia en e).
+  Nota de método: un primer corte por "días en que B042 operó" daba el resto en negativo, pero miraba el futuro (separaba los días en
+  que el precio siguió de largo); se descartó y se usó el corte conocido antes de operar.
+- Propuesta para el usuario (no aplicada): no contar B027/B032 como candidata aparte en junio; seguir midiéndola solo como referencia de B042.
+- **En vivo:** B009 (20-23 UTC) llegó a 33 casos: media +3 pb, mediana −4, 48 % positivos (t 0,1; sin el salto del 22-12, −20 pb): ni se confirma ni
+  se descarta, no pasa a firme. B019 (seguir la ruptura 13-15 UTC) va en 27 casos: 26 % de aciertos, media −72 pb; la idea de "no ir en contra" no
+  se está viendo en vivo (seguirla pierde; ir en contra no se midió con su propio stop). Los casos de B019 del 17 al 30-12 y los de B023 se
+  completaron hoy por script; el 17-12 de B019 fue ambiguo y no cuenta.
+
 ## Registro de sesiones
 
 - **2026-11-26** · Día 1:
@@ -397,3 +441,4 @@ idéntica (130 casos, +0,35R, 48 %).
 - **2026-12-28** · Día 33 (lunes): el 27-12 BTC osciló 48.915–50.419 y cerró 49.282 (ATR de 1 h 440, ATR diario 2.380). Plan neutral: compra A 48.700 (stop 48.370, TP1 49.962, R:B 3,8) la mejor, con rechazo y mitad de tamaño; venta B 49.962 no operar. Resultados: el 27-12 sin operación (la compra A no entró; la venta B "no operar" habría perdido −1R): A 2 TP / 11 SL −9,29R, B 5 / 9 −2,35R (ventas B 3 / 2, compras B 2 / 7). B027/B032 compra del 27-12: rompió 50.143 a las 11 UTC y stop a las 23 UTC (−1R; B027 7 cerradas −3,52R, B032 4 cerradas −4R); hoy compra al romper 50.419,29 (stop 49.229,13, objetivo 56.370,09). B042 en vivo: 0 casos; hoy solo venta stop 42.507 (stop 43.697, objetivo 36.556). Estudio a) "Ventas al rebote por nota y régimen": las ventas B pierden en los dos tramos (−0,13 / −0,17R Exness, bajo el azar) → se confirma no operarlas; ninguna nota del plan tiene ventaja clara en los dos tramos; R:B realizado del plan 1,1-1,5. Sin hipótesis nueva (45 de BTC).
 - **2026-12-29** · Día 34 (martes): el 28-12 BTC osciló 47.676–49.442 y cerró 49.024 (ATR de 1 h 350, ATR diario 2.294). Plan neutral: compra A 48.715 (stop 48.452, TP1 49.202, R:B 1,9) la mejor, con rechazo y mitad de tamaño; venta B 49.202 no operar. Resultados: la compra A del 28-12 entró a las 02:30 UTC y salió por stop a las 04:00 (−1R): A 2 TP / 12 SL −10,29R (compras A −1R, ventas A −9,29R), B 5 / 9 −2,35R (ventas B +1,52R, compras B −3,87R), C +1,10R. B027/B032 del 28-12 anulada; señal del día: compra al romper 49.442,39 (stop 48.295,47, 5R 55.176,99). B042 en vivo: 0 casos, 0R (hoy solo venta stop 42.507, stop 43.654, objetivo 36.772). Estudio b) robustez de B042: 18/18 celdas (10-55 días, stop 0,4-0,6 ATR) positivas en muestra y validación, invertida negativa en las 36; robusta en R (a diferencia de H035 en el oro), pero meses + 30-50 % en todas. No se cambia ninguna regla.
 - **2026-12-30** · Día 35 (miércoles): el 29-12 BTC osciló 47.736–49.300 y cerró 48.075 (ATR de 1 h 308, ATR diario 2.226). Plan bajista: venta 48.331 sale C (A degradada, regla 26-12) → no operar; compra B 47.706 (stop 47.475, TP1 48.331, R:B 2,7, contra el sesgo, stop corto) la "mejor" por puntos, recomendada no operar o mitad de tamaño. Resultados del 29-12: compra A +0,34R (con orden +1,86R) y venta B "no operar" +0,62R: A 3 TP / 12 SL −9,95R, B 6 / 9 −1,73R (ventas B +2,14R, compras B −3,87R), C +1,10R. B027/B032 del 29-12 anulada; hoy venta al romper 47.735,60 (stop 48.848,73, 5R 42.169,96). B042 en vivo: 0 casos, 0R (hoy solo venta stop 42.507, stop 43.620, objetivo 36.941). Estudio c) B042 en otros mercados: positiva en ETH, SOL, BNB y XRP en los dos tramos, invertida negativa en las 10 celdas; correlación mensual BTC–ETH 0,31 y la cartera no sube los meses positivos. Sin hipótesis nueva (45 de BTC; 0 variantes nuevas de la regla, 4 mercados).
+- **2026-12-31** · Día 36 (jueves, Nochevieja): el 30-12 BTC bajó a 47.703 (04 UTC), subió de 48.280 a 50.150 entre las 21 y las 24 UTC y cerró 50.000 (ATR de 1 h 452, ATR diario 2.206). Plan neutral: compra A 49.275 (stop 48.936, TP1 50.189, R:B 2,7; TP2 50.419, R:B 3,4) la mejor, con rechazo y mitad de tamaño; venta 50.189 sale C → no operar. Resultados del 30-12: compra B +1,07R y venta C "no operar" +1,25R (las dos +2,70R con orden). Acumulado: A 15 (3 TP, 12 SL) −9,95R —compras A 2 (1 TP, 1 SL) −0,66R, ventas A 13 (2 TP, 11 SL) −9,29R—; B 16 (7 TP, 9 SL) −0,66R —ventas B 6 (4 TP, 2 SL) +2,14R, compras B 10 (3 TP, 7 SL) −2,80R—; C 2 (2 TP) +2,35R. B027/B032 venta del 30-12 −1R (B027 8 cerradas −4,52R, B032 5 cerradas −5R); hoy compra al romper 50.150,00 (stop 49.047,10, 5R 55.664,52). B042 en vivo: BTC 0 casos, 0R (hoy solo venta stop 42.507, stop 43.609,90, objetivo 36.992,48); ETH 0 casos, 0R (solo venta stop 1.304,55, stop 1.345,70, objetivo 1.098,80). Estudio d) robustez de B027: 12/12 celdas positivas en los dos tramos pero débiles (t máx. 2,2 / 1,8), y la ventaja está en los días en que el nivel coincide con B042. Sin hipótesis nueva (45 de BTC; 12 celdas, 11 nuevas).
