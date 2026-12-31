@@ -367,6 +367,47 @@ ninguna celda lo supera de forma clara. Meses positivos poco informativos (7 mes
   (XAGUSD en Exness, medir antes su costo real) como hizo B042 con ETH, para tener más casos en vivo de la idea.
 - Cuenta de variantes del oro: ≈ 382 (este estudio no agrega reglas nuevas: 2 reglas × 4 mercados de confirmación).
 
+## 31-12 · Cartera con riesgo ajustado (cartera_riesgo.py)
+
+Las mismas reglas de cartera_reglas.py, sin tocar nada, operadas como dice el punto 8 del plan de junio. Fijado antes de
+mirar: (1) H029+H035 son un bloque; si al entrar una la otra está abierta, entra con la mitad; (2) parada: si las cerradas
+del bloque suman ≤ −8 R en el trimestre calendario, no hay entradas nuevas hasta el siguiente; (3) riesgo por bloque =
+6 % de la cuenta / peor caída del bloque en R **medida solo en la muestra** (dos bloques → techo de 12 %, punto 7).
+Resulta **0,19 % por operación en el oro** (peor caída −32,2 R) y **0,27 % en BTC** (−22,0 R). Netos de Exness, saldo
+compuesto, por fecha de cierre y sin contar la pérdida flotante de lo abierto (la caída real sería algo mayor).
+
+| Cartera | Tramo | Op. | Meses + | Trimestres + | Peor mes | Peor trimestre | Peor caída | Por año |
+|---|---|---|---|---|---|---|---|---|
+| **Ajustada, con parada** | muestra | 659 | 48 % | 50 % | −2,2 % | −4,6 % | **−9,4 %** | +3,7 % |
+| **Ajustada, con parada** | validación | 548 | 67 % | 80 % | −2,5 % | −1,8 % | **−5,6 %** | +14,2 % |
+| Ajustada, sin parada | muestra | 735 | 50 % | 50 % | −3,5 % | −6,6 % | −11,8 % | +2,3 % |
+| Ajustada, sin parada | validación | 572 | 67 % | 80 % | −2,5 % | −2,1 % | −7,2 % | +13,4 % |
+| 0,5 % fijo, con parada | muestra / valid. | | 48 / 67 % | 50 / 80 % | −5,3 / −4,8 % | −9,4 / −4,8 % | −20,8 / −13,0 % | +7,0 / +36,2 % |
+| 1 % fijo, con parada | muestra / valid. | | 48 / 67 % | 50 / 80 % | −10,3 / −9,5 % | −17,9 / −9,5 % | −37,7 / −24,7 % | +12,7 / +82,0 % |
+
+- **La parada de −8 R ayudó en los dos tramos.** En 2021-24 evitó 76 operaciones que sumaban −23,9 R (el bloque pasa de
+  −9,6 a +14,6 R) y en la validación 24 que sumaban −7,9 R. Nunca costó: los seis trimestres en que saltó, lo omitido
+  era negativo (2021-T1 −0,8 · 2021-T3 −11,5 · 2021-T4 −1,4 · 2022-T2 −10,2 · 2024-T4 −7,5 · 2025-T2 −0,4). Barajando los
+  resultados dentro de cada tramo, solo el 3 % (muestra) y el 2 % (validación) ahorra tanto: las rachas malas del bloque
+  parecen agruparse, coherente con la apuesta al régimen. Pero son 6 casos y casi todo el ahorro sale de 3.
+- **El umbral no es crítico:** de −4 a −12 R, lo omitido es negativo en los dos tramos (muestra −9,5 a −25,5 R; validación
+  −2,5 a −11,3 R). Se deja −8; no se elige otro.
+- **La parada no limita la caída total:** es por trimestre y el contador vuelve a cero. En 2021 saltó en T1, T3 y T4, y
+  el bloque igual acumuló −32,2 R (−53,2 sin parada).
+- **Forma de compartir el riesgo:** con «la mitad si la otra está abierta», las dos juntas pueden sumar 1,5 veces el riesgo,
+  más de lo que pide el punto 8. La versión estricta (cada una siempre con 0,5) da validación 63 % de meses y 80 % de
+  trimestres positivos, −5,4 % de caída y +10,4 % al año (muestra 48 %, 43 %, −9,0 %, +2,8 %). Con ella el bloque queda en
+  cero en la muestra (−1,0 R) y la parada casi no actúa (−3,3 / −0,5 R).
+- **BTC sostiene los años malos del oro:** en la muestra B042 aporta +38,5 de los +53,0 R.
+- **Lectura:** ajustar el riesgo mantiene la caída dentro del techo del 12 % también fuera de muestra, pero no crea
+  ventaja: los % de meses positivos son casi los mismos con cualquier riesgo. En el régimen de 2021-24 la cartera sería
+  casi plana, con menos de la mitad de los meses positivos. No cumple el criterio 5 en la muestra.
+- **Propuestas para el usuario (no aplicadas):** (a) el 0,5 % inicial y el 1 % posterior del plan de junio son demasiado para
+  esta cartera según el punto 7 (−20,8 % y −37,7 % en 2021-24): bajar a ≈ 0,2 % en el oro y ≈ 0,25 % en BTC; (b) aclarar en el
+  punto 8 cuál de las dos formas de compartir vale. Práctico: con un stop de ≈ 20 USD y un lote mínimo de 1 onza (0,01,
+  a confirmar en Exness), arriesgar 0,19 % pide una cuenta de ≈ 10.500 USD.
+- Cuenta de variantes del oro: ≈ 382 (no agrega reglas nuevas).
+
 ## Registro de sesiones
 
 - **2026-11-26** · Día 1:
@@ -522,3 +563,7 @@ ninguna celda lo supera de forma clara. Meses positivos poco informativos (7 mes
   - **H029 en vivo: 4 cerradas, 2 aciertos, +2,17 R**; venta abierta del 29-12 (3.574,73 PAXG, +0,73 R provisional). **H035 en vivo: primer caso**, venta del 29-12 16 UTC en 3.546,01 PAXG (bajo el mínimo de 20 días), abierta, −0,31 R provisional. Bloque H029+H035 en 2026-T4: +2,17 R cerradas (parada en −8 R).
   - Estudio c) H035 y H029 en plata, platino, cobre y petróleo (Hyperliquid, solo 2026-06 → hoy): H035 positiva en 3 de 4 (≈ +0,34 R juntas, t ≈ 1,8), H029 ≈ 0 (+0,03 R). La ruptura de 20 días se sostiene fuera del oro (como B042 en criptos); H029 no: alarma suave. Sin cambios de reglas.
   - Siguiente paso: estudio d) cartera con riesgo ajustado (bloque H029+H035 con parada −8 R por trimestre + B042).
+- **2026-12-31** · Sesión diaria (jueves, víspera de feriado): plan bajista, mejor entrada venta A 3.589,02 con rechazo en 15 m (SL 3.600,98, TP1 3.556,80, R:B 2,7); compra B 3.556,80 contra el sesgo: no operar. Plan del 30-12: la venta A tocó el stop en el rebote de la madrugada (−1 R); la compra C no entró con rechazo. Acumulado con rechazo: A −1,61 R (8), B −2,01 R (7), C −2 R (2).
+  - **H029 en vivo: 6 cerradas, 3 aciertos, +2,61 R** (29-12 +1,45 R por tiempo; 30-12 −1,01 R). **H035 en vivo: 0 cerradas**, venta del 29-12 abierta (−0,44 R provisional, vence el 31-12 16 UTC). Bloque H029+H035 en 2026-T4: +2,61 R cerradas (parada en −8 R). H018 sin señal del 28 al 30-12; H021 14 cerrados, media +7,0 pb.
+  - Estudio d) cartera con riesgo ajustado (0,19 % oro, 0,27 % BTC, fijado con la muestra): validación meses + 67 %, trimestres + 80 %, peor caída −5,6 %; muestra 48 %, 50 %, −9,4 %. La parada de −8 R ahorró 23,9 R en 2021-24 y 7,9 R después. Sin cambios de reglas; propuesta: bajar el riesgo inicial del plan de junio.
+  - Siguiente paso: estudio e) noticias fuertes y las reglas del oro.

@@ -4262,6 +4262,16 @@
    "fecha": "2026-12-30",
    "resultado": "Solo 2026-06 → 2026-12 (5000 velas de 1 h de Hyperliquid), 3 pb supuesto. H035 R neto: plata +0,52 (n 22), platino +0,61 (23), cobre −0,20 (17), petróleo +0,28 (21); 3/4 positivas, t ≤ 1,5, bajo el p95 del azar. H029: plata +0,03 (72), platino −0,07 (83), cobre −0,08 (79), petróleo +0,26 (74); ≈ 0. Oro en la misma ventana: H029 +0,23 PAXG, H035 +0,16 PAXG / +0,61 HL.",
    "nota": "Estudio de confirmación: no cambia las reglas en seguimiento. Historia corta, sin muestra propia."
+  },
+  {
+   "id": "CARTERA2",
+   "nombre": "Cartera con riesgo ajustado: bloque H029+H035 con parada −8 R/trimestre + B042",
+   "idea": "Riesgo por bloque = 6 % / peor caída en R del bloque en la muestra; parada trimestral del punto 8; fijado antes de mirar.",
+   "estado": "descriptivo",
+   "codigo": "cartera_riesgo.py",
+   "fecha": "2026-12-31",
+   "resultado": "Riesgo 0,19 % (oro) y 0,27 % (BTC). Muestra: meses + 48 %, trimestres + 50 %, peor caída −9,4 %, +3,7 %/año. Validación: 67 %, 80 %, −5,6 %, +14,2 %/año. La parada omitió −23,9 R (76 op.) en la muestra y −7,9 R (24 op.) en la validación; azar de la parada: 3 % y 2 % de los barajados iguales o peores.",
+   "nota": "No agrega reglas ni cambia parámetros. Con 0,5 % por operación la peor caída habría sido −20,8 % / −13,0 %."
   }
  ],
  "probadas": 32
