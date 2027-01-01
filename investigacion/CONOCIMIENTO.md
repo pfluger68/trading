@@ -408,6 +408,40 @@ compuesto, por fecha de cierre y sin contar la pérdida flotante de lo abierto (
   a confirmar en Exness), arriesgar 0,19 % pide una cuenta de ≈ 10.500 USD.
 - Cuenta de variantes del oro: ≈ 382 (no agrega reglas nuevas).
 
+## 01-01 · Noticias fuertes y las reglas del oro (noticias_oro.py)
+
+¿H029 y H035 rinden distinto cuando abren en la hora de un dato fuerte de EE. UU. o lo cruzan abiertas? Calendario con fechas
+exactas: empleo e IPC del archivo de la BLS (con los atrasos por los cierres del gobierno) y Fed del de H022; 190 datos desde 2021.
+Control sin mirar direcciones: la vela del dato es 2,1 veces (empleo), 1,8 (IPC) y 3,3 (Fed) la de una hora normal. Reglas exactas,
+neto de Exness, las dos juntas (bloque, a tamaño completo). Todo fijado antes de mirar.
+
+| Operaciones del bloque | Muestra (2021 → 06-2024) | Validación (07-2024 → hoy) |
+|---|---|---|
+| Abren en la vela del dato o en la siguiente | 15 · 40 % · +0,15 R | 8 · **0 %** · −1,01 R |
+| Entraron antes y cruzan el dato: R final | 32 · 38 % · +0,18 R | 23 · 48 % · +0,39 R |
+| … y R que queda desde la apertura de esa vela | −0,06 R | +0,13 R |
+| Resto | 519 · 33 % · −0,03 R | 412 · 39 % · +0,25 R |
+
+| Filtro (cambio en R total) | Muestra (sin filtro −8,7 R) | Validación (sin filtro +102,7 R) |
+|---|---|---|
+| No abrir en la vela del dato ni en la siguiente | −2,3 | +8,1 |
+| Cerrar a la apertura de la vela del dato | +2,0 | −3,0 |
+| Las dos cosas | −0,3 | +5,1 |
+
+- **No conviene un filtro de noticias.** Cada filtro cambia de signo entre los tramos. El único resultado llamativo es «no abrir» en la
+  validación: las 8 entradas perdieron, y ninguno de 1000 calendarios falsos mejoró tanto. Pero son 8 casos, en la muestra las mismas
+  entradas ganaban, y se miraron varios filtros: queda como dato a vigilar, no como regla.
+- **Afecta poco:** solo el 7-8 % de las operaciones abre en el dato o lo cruza. H035 casi no tiene casos (4 abren y 10 cruzan en 6 años),
+  así que de H035 sola no se puede decir nada; tampoco de la Fed por separado (2 entradas).
+- **Cuidado con el R final de las que cruzan:** parece mejor que el resto, pero es un sesgo (las que duran más son las que ganan).
+  Medido desde la apertura de la vela del dato, lo que queda es ≈ 0.
+- **Deslizamiento:** 17 de 589 stops caen en la vela del dato. Con 20 pb de más en cada uno serían −4,2 y −4,6 R en total, que la prueba
+  no cuenta. Hay que medirlo en la demo de Exness (abril).
+- **Entradas con el oro cerrado (hallazgo lateral, a revisar antes de junio):** H029 usa PAXG, que cotiza siempre, y a veces entra con el oro
+  físico cerrado. En el backtest es raro (12 de 832 por el cierre semanal, −7,2 R), pero en vivo son 2 de 7 casos (24-12 22 UTC y 26-12), −1,75 R:
+  no se podían ejecutar en Exness. La regla y la cuenta no se tocan. **Propuesta para el usuario:** en junio, informar H029 con y sin los casos no ejecutables.
+- Cuenta de variantes del oro: ≈ 382 (no agrega reglas de entrada).
+
 ## Registro de sesiones
 
 - **2026-11-26** · Día 1:
@@ -567,3 +601,7 @@ compuesto, por fecha de cierre y sin contar la pérdida flotante de lo abierto (
   - **H029 en vivo: 6 cerradas, 3 aciertos, +2,61 R** (29-12 +1,45 R por tiempo; 30-12 −1,01 R). **H035 en vivo: 0 cerradas**, venta del 29-12 abierta (−0,44 R provisional, vence el 31-12 16 UTC). Bloque H029+H035 en 2026-T4: +2,61 R cerradas (parada en −8 R). H018 sin señal del 28 al 30-12; H021 14 cerrados, media +7,0 pb.
   - Estudio d) cartera con riesgo ajustado (0,19 % oro, 0,27 % BTC, fijado con la muestra): validación meses + 67 %, trimestres + 80 %, peor caída −5,6 %; muestra 48 %, 50 %, −9,4 %. La parada de −8 R ahorró 23,9 R en 2021-24 y 7,9 R después. Sin cambios de reglas; propuesta: bajar el riesgo inicial del plan de junio.
   - Siguiente paso: estudio e) noticias fuertes y las reglas del oro.
+- **2027-01-01** · Sesión diaria (viernes, feriado: oro cerrado hasta el domingo 3-1 a la noche): sesgo bajista, sin entradas; zonas solo de referencia (venta 3.595,28-3.596,67; compra 3.570,80-3.572,20). Plan del 31-12: la compra B (no operar) tocó el objetivo, +2,07 R; la venta A entró y sigue abierta en Hyperliquid (+0,19 R provisional). Acumulado con rechazo: A −1,61 R (8), B +0,06 R (8), C −2 R (2).
+  - **H029 en vivo: 7 cerradas, 3 aciertos, +1,60 R** (venta del 31-12, −1,01 R). **H035 en vivo: 1 cerrada, 0 aciertos, −1,01 R** (la venta del 29-12 tocó el stop). Bloque H029+H035: 2026-T4 cerró en +0,59 R; 2027-T1 empieza en 0 R. H018 31-12 sin señal; H021 15 cerrados, media +2,6 pb.
+  - Estudio e) noticias fuertes (empleo, IPC, Fed) y las reglas del oro: sin filtro de noticias. No abrir en la hora del dato da −2,3 R en la muestra y +8,1 R en la validación (8 casos); cerrar antes, +2,0 y −3,0 R. Sin cambios de reglas.
+  - Siguiente paso: estudio f) H035 por día de la semana y hora.

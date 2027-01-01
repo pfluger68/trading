@@ -1,119 +1,75 @@
 {
- "fecha": "2026-12-31",
- "generado": "2026-12-31T07:17Z",
+ "fecha": "2027-01-01",
+ "generado": "2027-01-01T07:16Z",
  "mercado": "XAUUSD",
  "fuente": "Hyperliquid xyz:GOLD",
- "precio": 3565.8,
+ "precio": 3581.2,
  "sesgo": "bajista",
- "atr_diario": 48.84,
- "atr_1h": 13.74,
+ "atr_diario": 50.11,
+ "atr_1h": 4.66,
  "contexto": {
-  "ema20_d": 3637.2,
-  "ema50_d": 3725.4,
+  "ema20_d": 3631.98,
+  "ema50_d": 3719.79,
   "ayer": {
-   "max": 3572.0,
-   "min": 3517.0,
-   "cierre": 3524.2
+   "max": 3595.6,
+   "min": 3511.6,
+   "cierre": 3582.4
   },
-  "pivote": 3537.73
+  "pivote": 3563.2
  },
  "zonas": [
   {
    "tipo": "venta",
-   "desde": 3585.3,
-   "hasta": 3592.73,
-   "peso": 4.5,
-   "motivo": "giro de 1 h, giro de 4 h, nodo de volumen, R2"
-  },
-  {
-   "tipo": "venta",
-   "desde": 3625.49,
-   "hasta": 3629.61,
-   "peso": 2.5,
+   "desde": 3584.6,
+   "hasta": 3586.0,
+   "peso": 2.0,
    "motivo": "giro de 1 h, giro de 4 h"
   },
   {
    "tipo": "venta",
-   "desde": 3637.6,
-   "hasta": 3645.5,
-   "peso": 3.0,
-   "motivo": "giro de 4 h"
+   "desde": 3595.28,
+   "hasta": 3596.67,
+   "peso": 4.0,
+   "motivo": "giro de 1 h, giro de 4 h, máximo de ayer, EMA 50 de 4 h"
   },
   {
-   "tipo": "compra",
-   "desde": 3553.9,
-   "hasta": 3559.7,
-   "peso": 3.0,
-   "motivo": "nodo de volumen, R1, giro de 1 h"
-  },
-  {
-   "tipo": "compra",
-   "desde": 3534.0,
-   "hasta": 3540.7,
-   "peso": 3.5,
-   "motivo": "giro de 1 h, nodo de volumen, pivote"
-  },
-  {
-   "tipo": "compra",
-   "desde": 3514.94,
-   "hasta": 3519.06,
+   "tipo": "venta",
+   "desde": 3624.8,
+   "hasta": 3626.2,
    "peso": 2.0,
-   "motivo": "giro de 1 h, mínimo de ayer"
-  }
- ],
- "operaciones": [
-  {
-   "lado": "venta",
-   "entrada": 3589.02,
-   "sl": 3600.98,
-   "tp1": 3556.8,
-   "tp2": 3537.35,
-   "rb1": 2.69,
-   "a_favor": true,
-   "condicion": "Entrar solo si en 15 m aparece rechazo dentro de la zona (mecha o vela envolvente). Si no, no hay operación.",
-   "calificacion": {
-    "puntos": 84,
-    "nota": "A",
-    "motivos": [
-     "a favor del sesgo",
-     "zona fuerte (peso 4,5)",
-     "R:B 2,7",
-     "a 1,7 ATR del precio",
-     "stop de 0,9 ATR (corto: el ruido puede sacarlo)"
-    ]
-   }
+   "motivo": "giro de 1 h, giro de 4 h"
   },
   {
-   "lado": "compra",
-   "entrada": 3556.8,
-   "sl": 3545.66,
-   "tp1": 3589.02,
-   "tp2": 3627.55,
-   "rb1": 2.89,
-   "a_favor": false,
-   "condicion": "Entrar solo si en 15 m aparece rechazo dentro de la zona (mecha o vela envolvente). Si no, no hay operación.",
-   "calificacion": {
-    "puntos": 58,
-    "nota": "B",
-    "motivos": [
-     "contra el sesgo",
-     "zona media (peso 3,0)",
-     "R:B 2,9",
-     "a 0,7 ATR del precio",
-     "stop de 0,8 ATR (corto: el ruido puede sacarlo)"
-    ]
-   }
+   "tipo": "compra",
+   "desde": 3570.8,
+   "hasta": 3572.2,
+   "peso": 3.0,
+   "motivo": "giro de 4 h, giro de 1 h"
+  },
+  {
+   "tipo": "compra",
+   "desde": 3551.0,
+   "hasta": 3552.47,
+   "peso": 2.0,
+   "motivo": "giro de 1 h, nodo de volumen"
+  },
+  {
+   "tipo": "compra",
+   "desde": 3510.9,
+   "hasta": 3512.3,
+   "peso": 3.0,
+   "motivo": "giro de 1 h, giro de 4 h, mínimo de ayer"
   }
  ],
+ "operaciones": [],
  "notas": [
-  "Jueves 31-12: el oro abre, con liquidez de fin de año. Mañana 1-1 está cerrado y después viene el fin de semana: no dejar nada abierto al cierre de hoy (confirmar en Exness si hoy cierra antes).",
-  "Mejor entrada: la venta A en 3.589,02 (zona 3.585,30-3.592,73, fuerte, peso 4,5), a favor del sesgo bajista y solo con rechazo en 15 m. Stop 3.600,98 (0,9 ATR de 1 h, algo corto), TP1 3.556,80 (R:B 2,7), TP2 3.537,35. Ojo: el oro rebotó unos 69 USD desde el mínimo de la madrugada (3.511,6 a 3.580,4 en Hyperliquid) y el ATR de 1 h subió de 8 a 14 USD; si llega a la zona con velas fuertes y sin rechazo, no hay operación.",
-  "Compra B 3.556,80: no operar. Va contra el sesgo, y en la prueba hacia atrás del 30-11 las operaciones contra el sesgo fueron peores en los dos tramos. Se mide igual, con su nota B.",
-  "Plan del 30-12: la venta A 3.569,93 entró con rechazo (3.565,20, 03:15 UTC del 31-12) y tocó el stop de 3.576,01 quince minutos después (−1 R), en el rebote de la madrugada: el stop de 0,7 ATR era corto, como se avisó. La compra C 3.540,70 (no operar) no entró con rechazo; con orden pendiente habría sido stop. Acumulado con rechazo (30-11 a 30-12): A −1,61 R (8 cerradas: 3 TP, 5 SL), B −2,01 R (7: 2 TP, 5 SL), C −2 R (2: 0 TP, 2 SL).",
-  "Seguimiento H029 (no es regla validada): hoy tendencia bajista → solo ventas. EMA 20 de 1 h: PAXG 3.535,2 y Hyperliquid (XAU_HL_1h, el gráfico del usuario) ≈ 3.550,2; ATR de 1 h 14,0 PAXG / 13,7 Hyperliquid; hay impulso previo de ≥ 1 ATR. Condición: vela de 1 h bajista que toca la EMA 20 de 1 h y cierra por debajo; el precio está ≈ 20 USD por encima de la EMA, así que primero tendría que caer y cerrar bajo ella. Entrada en la apertura siguiente; stop en el máximo de 4 velas + 0,1 ATR; objetivo 3R; máximo 24 h. Dos casos cerrados desde ayer: venta 29-12 11 UTC (3.574,73 PAXG) cerrada por tiempo, +1,45 R; venta 30-12 16 UTC (3.524,99) con stop en 3.545,08, −1,01 R. En vivo: 6 cerradas, 3 aciertos, +2,61 R (Exness).",
-  "Seguimiento H035 (no es regla validada): máximo de 20 días 3.725,76 y mínimo 3.502,63 (PAXG); en Hyperliquid ≈ 3.748 y ≈ 3.517. El sesgo bajista permite solo ventas: vela de 1 h que cierre bajo el mínimo de 20 días; entrada en la apertura siguiente; stop 1,5 ATR de 1 h (≈ 21 USD hoy); objetivo 3R; máximo 48 h; cierre el viernes 20 UTC. Sin casos nuevos: ayer hubo cierres bajo el mínimo de entonces (3.523,14), pero no cuentan porque ya hay una venta abierta (29-12 16 UTC, 3.546,01 PAXG, stop 3.565,67, objetivo 3.487,04). Va −0,44 R provisional, llegó a menos de 2 USD del stop y vence hoy a las 16 UTC (13:00 de Buenos Aires). En vivo: 0 cerradas, 1 abierta.",
-  "Bloque H029+H035 (riesgo compartido, parada −8 R por trimestre): 2026-T4 +2,61 R cerradas y −0,44 R abierta, sumadas a tamaño completo. Lejos de la parada. Mañana empieza el trimestre 2027-T1 y la cuenta vuelve a cero.",
-  "Estudio del día (cartera con riesgo ajustado: bloque H029+H035 con parada + B042): con 0,19 % por operación en el oro y 0,27 % en BTC, fijados solo con 2021-24, la validación da 67 % de meses y 80 % de trimestres positivos, con peor caída de −5,6 % de la cuenta. En 2021-24, 48 % de meses positivos y −9,4 %. La parada de −8 R ahorró 23,9 R en 2021-24 y 7,9 R en la validación. No cambia ninguna regla."
+  "Viernes 1-1, feriado: el oro está cerrado y después viene el fin de semana. Hoy no hay entradas. Reabre el domingo 3-1 a la noche (confirmar la hora en Exness) y el próximo plan operable es el del lunes 4-1.",
+  "Las zonas quedan solo como referencia para la reapertura: venta 3.595,28-3.596,67 (la más fuerte, peso 4, máximo de ayer) y 3.624,80-3.626,20; compra 3.570,80-3.572,20 y 3.510,90-3.512,30 (mínimo de ayer). Sesgo bajista: 3.581,20 está bajo la EMA 20 diaria (3.631,98). El plan automático daba una venta A en 3.585,30 y una compra B en 3.571,50 con stops de 3,5 USD: se quitaron porque salen de un ATR de 1 h de feriado (4,7 USD) y no son reales. Si el domingo abre con salto, no perseguirlo.",
+  "Plan del 31-12: la compra B 3.556,80 (contra el sesgo, marcada no operar) tocó el objetivo, +2,07 R con rechazo. La venta A 3.589,02 entró con rechazo a las 14:30 UTC en 3.584,30 y sigue abierta en la medición de Hyperliquid, +0,19 R provisional. Acumulado con rechazo (30-11 a 31-12): A −1,61 R (8 cerradas: 3 TP, 5 SL), B +0,06 R (8: 3 TP, 5 SL), C −2 R (2: 0 TP, 2 SL). Una compra B contra el sesgo que sale bien no cambia la regla.",
+  "Seguimiento H029 (no es regla validada): tendencia bajista → solo ventas, pero hoy no aplica porque el oro está cerrado. EMA 20 de 1 h: PAXG 3.553,9 y Hyperliquid (XAU_HL_1h, el gráfico del usuario) ≈ 3.575,5; ATR de 1 h 4,8 PAXG / 4,7 Hyperliquid; sin impulso previo. Condición: vela de 1 h bajista que toca la EMA 20 de 1 h y cierra por debajo, tras impulso de ≥ 1 ATR; entrada en la apertura siguiente; stop en el máximo de 4 velas + 0,1 ATR; objetivo 3R; máximo 24 h. Caso nuevo: venta 31-12 11 UTC (3.534,13 PAXG) con stop en 3.559,32, −1,01 R en 4 horas. En vivo: 7 cerradas, 3 aciertos, +1,60 R (Exness).",
+  "Seguimiento H035 (no es regla validada): máximo de 20 días 3.725,76 y mínimo 3.501,50 (PAXG); en Hyperliquid ≈ 3.748 y ≈ 3.512. El sesgo bajista permite solo ventas: vela de 1 h que cierre bajo el mínimo de 20 días; entrada en la apertura siguiente; stop 1,5 ATR de 1 h; objetivo 3R; máximo 48 h; cierre el viernes 20 UTC. Hoy no aplica (cerrado). La venta del 29-12 (3.546,01 PAXG) tocó el stop de 3.565,67 el 31-12 a las 14 UTC, una hora antes de su vencimiento: −1,01 R. En vivo: 1 cerrada, 0 aciertos, −1,01 R.",
+  "Bloque H029+H035 (riesgo compartido, parada −8 R por trimestre): 2026-T4 cerró en +0,59 R (sumadas a tamaño completo). 2027-T1 empieza en 0 R, sin operaciones abiertas.",
+  "Estudio del día (empleo, IPC y Fed frente a H029 y H035, 2021 → hoy, fechas exactas): no conviene un filtro de noticias. Solo el 7-8 % de las operaciones abre en la hora del dato o lo cruza. No abrir en esa hora habría costado 2,3 R en 2021-24 y ahorrado 8,1 R después (8 casos, los 8 perdieron): signo contrario entre tramos y muy pocos casos. Cerrar antes del dato: +2,0 R y −3,0 R. No cambia ninguna regla. Próximo dato de empleo: viernes 8-1, 13:30 UTC (10:30 de Buenos Aires); IPC: miércoles 13-1, misma hora."
  ],
- "mejor": 0
+ "mejor": null
 }

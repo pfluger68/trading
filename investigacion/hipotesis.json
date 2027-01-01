@@ -4272,6 +4272,16 @@
    "fecha": "2026-12-31",
    "resultado": "Riesgo 0,19 % (oro) y 0,27 % (BTC). Muestra: meses + 48 %, trimestres + 50 %, peor caída −9,4 %, +3,7 %/año. Validación: 67 %, 80 %, −5,6 %, +14,2 %/año. La parada omitió −23,9 R (76 op.) en la muestra y −7,9 R (24 op.) en la validación; azar de la parada: 3 % y 2 % de los barajados iguales o peores.",
    "nota": "No agrega reglas ni cambia parámetros. Con 0,5 % por operación la peor caída habría sido −20,8 % / −13,0 %."
+  },
+  {
+   "id": "NOTICIAS1",
+   "nombre": "Noticias fuertes de EE. UU. (empleo, IPC, Fed) y las reglas H029 y H035",
+   "idea": "¿Rinden distinto las operaciones que abren en la hora del dato o lo cruzan? ¿Conviene filtrar?",
+   "estado": "descriptivo",
+   "codigo": "noticias_oro.py",
+   "fecha": "2027-01-01",
+   "resultado": "Bloque. Abren en el dato: muestra 15 (+0,15 R), validación 8 (−1,01 R, 0 aciertos). Lo cruzan: 32 (R desde el dato −0,06) y 23 (+0,13). Resto: 519 (−0,03) y 412 (+0,25). No abrir en el dato: −2,3 / +8,1 R; cerrar antes: +2,0 / −3,0 R; las dos: −0,3 / +5,1 R. Stops en la vela del dato: 9 de 335 y 8 de 254.",
+   "nota": "Sin filtro: los signos se contradicen entre tramos y hay muy pocos casos. No cambia reglas ni agrega variantes de entrada."
   }
  ],
  "probadas": 32
