@@ -23,7 +23,7 @@ Las reglas de método son las de `investigacion/README.md`.
 
 - **B032 · B027 solo con la volatilidad en contracción (ATR5/ATR60 < 1), en seguimiento desde el 17-12.** Pasa el filtro formal (muestra n 518: aciertos 38,6 %, R:B 2,4, R neto Exness +0,28, t 3,3, meses + 52 %; validación n 263: aciertos 35,7 %, R:B 2,2, +0,11R, t 1,0, meses + 57 %; azar +0,015R), pero **el filtro no agrega nada fuera de muestra**: B027 sin filtro +0,115R, expansión +0,117R. Lo que se sigue es en realidad B027 con la mitad de las operaciones (≈ 2 por semana). Tamaño reducido; suele pasar la noche (swap). Si tras 30 casos no supera a B027 sin filtro, se descarta el filtro.
 
-- **B042 · Ruptura del extremo de 20 días a favor de la SMA200 (seguimiento en vivo, NO regla validada), desde el 24-12 a pedido del usuario.** Reglas fijas de la variante elegida (sma200·0,5 ATR diario·5R, máx. 48 h, una por día); backtest +0,29 / +0,35R neto Exness pero meses + 39 / 48 %. Se mide con `investigacion/seguimiento_ruptura20.py btc` (clave `B042` de `seguimiento.json`). Al 29-12: 0 casos. Robusta a parámetros vecinos (18/18 positivas en muestra y validación, estudio del 29-12); meses + < 50 % en todas. 30-12: la misma regla exacta es positiva también en ETH, SOL, BNB y XRP en los dos tramos (sección 30-12), pero con correlación entre criptos y meses + 40-55 %.
+- **B042 · Ruptura del extremo de 20 días a favor de la SMA200 (seguimiento en vivo, NO regla validada), desde el 24-12 a pedido del usuario.** Reglas fijas de la variante elegida (sma200·0,5 ATR diario·5R, máx. 48 h, una por día); backtest +0,29 / +0,35R neto Exness pero meses + 39 / 48 %. Se mide con `investigacion/seguimiento_ruptura20.py btc` (clave `B042` de `seguimiento.json`). Al 29-12: 0 casos. Robusta a parámetros vecinos (18/18 positivas en muestra y validación, estudio del 29-12); meses + < 50 % en todas. 30-12: la misma regla exacta es positiva también en ETH, SOL, BNB y XRP en los dos tramos (sección 30-12), pero con correlación entre criptos y meses + 40-55 %. 01-01: con swap de 20 % anual (supuesto) queda en +0,27 / +0,31R; sigue positiva hasta 50 % anual (sección 01-01-2027).
 
 ## Descartado
 
@@ -400,6 +400,44 @@ extremo de 20 días a favor de la SMA 200 (se sabe antes de operar); "otros": el
   se está viendo en vivo (seguirla pierde; ir en contra no se midió con su propio stop). Los casos de B019 del 17 al 30-12 y los de B023 se
   completaron hoy por script; el 17-12 de B019 fue ambiguo y no cuenta.
 
+## 01-01-2027 · Swap y costo real de B042
+
+`investigacion/btc/estudio_swap_b042.py` → `estudio_swap_b042.json`. Las mismas operaciones de B042 (246 en la muestra, 130 en la
+validación; sin tocar entrada, stop ni salida), restando el swap de cada noche cobrada.
+
+**No tengo la tasa exacta de Exness.** Su página de cripto no muestra la cifra en texto (remite a la calculadora) y dice que cambia a
+diario; sí confirma que BTCUSD y ETHUSD cobran **triple la noche del viernes**. Su blog incluye las criptos entre los instrumentos sin
+swap cuando la cuenta tiene ese beneficio, pero se contradice sobre si es lo normal, y Exness puede quitarlo. Por eso se fijaron antes de
+mirar cinco tasas anuales, cobradas igual a compras y ventas: 0, 10, 20 (central), 30 y 50 %. Referencia de otro bróker: LiteFinance
+publica −25 para los dos lados (sin aclarar la unidad). Corte a las 17:00 de Nueva York (19 h de Argentina en invierno de EE. UU., 18 h
+en verano), de lunes a viernes.
+
+Muestra / validación, neto con 2 pb de Exness más swap (la columna "R 10 pb" usa 10 pb más swap):
+
+| Swap anual (por noche) | R medio | t | aciertos % | R:B | R total | semanas + % | meses + % | peor racha | peor caída R | R 10 pb | invertida |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 % (0,0 pb) | +0,29 / +0,35 | 2,14 / 1,95 | 31,7 / 36,9 | 3,09 / 2,68 | +71,9 / +45,9 | 34,9 / 44,4 | 38,9 / 48,0 | 8 / 10 | −22,6 / −12,4 | +0,25 / +0,30 | −0,13 / −0,22 |
+| 10 % (2,7 pb) | +0,28 / +0,33 | 2,07 / 1,85 | 31,7 / 36,9 | 3,05 / 2,62 | +69,2 / +43,3 | 34,9 / 44,4 | 38,9 / 48,0 | 8 / 10 | −22,8 / −12,8 | +0,24 / +0,28 | −0,14 / −0,24 |
+| 20 % (5,5 pb) | +0,27 / +0,31 | 2,0 / 1,75 | 31,7 / 36,2 | 3,01 / 2,64 | +66,6 / +40,7 | 34,0 / 44,4 | 38,9 / 48,0 | 8 / 10 | −23,1 / −13,6 | +0,23 / +0,26 | −0,16 / −0,26 |
+| 30 % (8,2 pb) | +0,26 / +0,29 | 1,92 / 1,64 | 30,9 / 36,2 | 3,09 / 2,58 | +63,9 / +38,2 | 34,0 / 42,6 | 37,0 / 44,0 | 17 / 10 | −23,3 / −14,4 | +0,22 / +0,24 | −0,17 / −0,28 |
+| 50 % (13,7 pb) | +0,24 / +0,25 | 1,77 / 1,43 | 30,9 / 34,6 | 3,01 / 2,63 | +58,6 / +33,0 | 33,0 / 40,7 | 33,3 / 44,0 | 17 / 11 | −23,8 / −15,9 | +0,20 / +0,20 | −0,20 / −0,32 |
+
+- **Sigue positiva en todo el rango.** Con la tasa central pierde 0,02R por operación en la muestra y 0,04R en la validación. Incluso lo
+  peor probado (50 % anual y 10 pb) da +0,20R en los dos tramos. Para dejarla en cero haría falta un swap de ≈ 270 % / 180 % anual.
+- **Por qué pesa poco:** el stop es ancho (mediana 208 / 169 pb) y solo el 40 / 51 % de las operaciones llega a pagar una noche (las
+  perdedoras suelen salir antes). La media es 0,8 / 1,1 noches cobradas, contando triple el viernes. Lo pagan sobre todo las ganadoras
+  (1,7 / 2,2 noches), así que baja un poco el R:B real.
+- **Lo que empeora es la certeza, que ya era justa:** con 20 %, t 2,0 / 1,75; con 50 %, 1,8 / 1,4. Los meses positivos no mejoran
+  (39 / 48 %; 33-37 / 44 % con 30 % o más). El swap no descarta B042, pero tampoco resuelve lo que le falta: la consistencia mensual.
+- **Corte descriptivo por lado (20 %; no es una regla):** compras +0,32 / +0,09R, ventas +0,14 / +0,64R. En la validación casi todo viene de
+  las ventas (54 casos) y de 2024 y 2026; 2025 da −0,13R. No se filtra por lado.
+- **Corrige una nota anterior:** "pasa la noche el 59-61 %" contaba operaciones de más de 12 h. Las que pagan al menos un corte son 40 / 51 %.
+- **Lo que falta:** la tasa real (la app muestra swap largo y corto de BTCUSD en la ficha del instrumento, y si la cuenta es sin swap) y el
+  deslizamiento de la orden stop, que en una ruptura puede pesar más que el swap (la columna de 10 pb deja ≈ 8 pb para eso). Se miden en la demo de abril.
+- Propuesta para el usuario (no aplicada): usar 20 % anual como swap supuesto de B042 hasta tener el dato de la demo.
+- Fuentes: [Exness, cripto](https://www.exness.com/es/crypto/) · [Exness, swaps](https://www.exness.com/blog/product/swaps-overnight-fees/) ·
+  [LiteFinance, cripto](https://www.litefinance.org/trading/trading-instruments/crypto/?cid=224013).
+
 ## Registro de sesiones
 
 - **2026-11-26** · Día 1:
@@ -442,3 +480,4 @@ extremo de 20 días a favor de la SMA 200 (se sabe antes de operar); "otros": el
 - **2026-12-29** · Día 34 (martes): el 28-12 BTC osciló 47.676–49.442 y cerró 49.024 (ATR de 1 h 350, ATR diario 2.294). Plan neutral: compra A 48.715 (stop 48.452, TP1 49.202, R:B 1,9) la mejor, con rechazo y mitad de tamaño; venta B 49.202 no operar. Resultados: la compra A del 28-12 entró a las 02:30 UTC y salió por stop a las 04:00 (−1R): A 2 TP / 12 SL −10,29R (compras A −1R, ventas A −9,29R), B 5 / 9 −2,35R (ventas B +1,52R, compras B −3,87R), C +1,10R. B027/B032 del 28-12 anulada; señal del día: compra al romper 49.442,39 (stop 48.295,47, 5R 55.176,99). B042 en vivo: 0 casos, 0R (hoy solo venta stop 42.507, stop 43.654, objetivo 36.772). Estudio b) robustez de B042: 18/18 celdas (10-55 días, stop 0,4-0,6 ATR) positivas en muestra y validación, invertida negativa en las 36; robusta en R (a diferencia de H035 en el oro), pero meses + 30-50 % en todas. No se cambia ninguna regla.
 - **2026-12-30** · Día 35 (miércoles): el 29-12 BTC osciló 47.736–49.300 y cerró 48.075 (ATR de 1 h 308, ATR diario 2.226). Plan bajista: venta 48.331 sale C (A degradada, regla 26-12) → no operar; compra B 47.706 (stop 47.475, TP1 48.331, R:B 2,7, contra el sesgo, stop corto) la "mejor" por puntos, recomendada no operar o mitad de tamaño. Resultados del 29-12: compra A +0,34R (con orden +1,86R) y venta B "no operar" +0,62R: A 3 TP / 12 SL −9,95R, B 6 / 9 −1,73R (ventas B +2,14R, compras B −3,87R), C +1,10R. B027/B032 del 29-12 anulada; hoy venta al romper 47.735,60 (stop 48.848,73, 5R 42.169,96). B042 en vivo: 0 casos, 0R (hoy solo venta stop 42.507, stop 43.620, objetivo 36.941). Estudio c) B042 en otros mercados: positiva en ETH, SOL, BNB y XRP en los dos tramos, invertida negativa en las 10 celdas; correlación mensual BTC–ETH 0,31 y la cartera no sube los meses positivos. Sin hipótesis nueva (45 de BTC; 0 variantes nuevas de la regla, 4 mercados).
 - **2026-12-31** · Día 36 (jueves, Nochevieja): el 30-12 BTC bajó a 47.703 (04 UTC), subió de 48.280 a 50.150 entre las 21 y las 24 UTC y cerró 50.000 (ATR de 1 h 452, ATR diario 2.206). Plan neutral: compra A 49.275 (stop 48.936, TP1 50.189, R:B 2,7; TP2 50.419, R:B 3,4) la mejor, con rechazo y mitad de tamaño; venta 50.189 sale C → no operar. Resultados del 30-12: compra B +1,07R y venta C "no operar" +1,25R (las dos +2,70R con orden). Acumulado: A 15 (3 TP, 12 SL) −9,95R —compras A 2 (1 TP, 1 SL) −0,66R, ventas A 13 (2 TP, 11 SL) −9,29R—; B 16 (7 TP, 9 SL) −0,66R —ventas B 6 (4 TP, 2 SL) +2,14R, compras B 10 (3 TP, 7 SL) −2,80R—; C 2 (2 TP) +2,35R. B027/B032 venta del 30-12 −1R (B027 8 cerradas −4,52R, B032 5 cerradas −5R); hoy compra al romper 50.150,00 (stop 49.047,10, 5R 55.664,52). B042 en vivo: BTC 0 casos, 0R (hoy solo venta stop 42.507, stop 43.609,90, objetivo 36.992,48); ETH 0 casos, 0R (solo venta stop 1.304,55, stop 1.345,70, objetivo 1.098,80). Estudio d) robustez de B027: 12/12 celdas positivas en los dos tramos pero débiles (t máx. 2,2 / 1,8), y la ventaja está en los días en que el nivel coincide con B042. Sin hipótesis nueva (45 de BTC; 12 celdas, 11 nuevas).
+- **2027-01-01** · Día 37 (viernes, Año Nuevo): el 31-12 BTC subió a 51.692 (01 UTC), cayó a 48.874 (16 UTC) y cerró 49.383 (ATR de 1 h 426, ATR diario 2.220). Plan neutral: compra A 49.275 (stop 48.956, TP1 50.693, R:B 4,4) la mejor, con rechazo y mitad de tamaño (stop dentro de la zona fuerte de abajo); venta B 50.693 no operar. Resultados del 31-12: ninguna entró con rechazo (con orden la compra A habría dado −1R). Acumulado sin cambios: A 15 (3 TP, 12 SL) −9,95R —compras A −0,66R, ventas A −9,29R—; B 16 (7 TP, 9 SL) −0,66R —ventas B +2,14R, compras B −2,80R—; C 2 (2 TP) +2,35R. B027/B032 compra del 31-12 −1R tras ir +1,40R (B027 9 cerradas −5,52R, B032 6 cerradas −6R); hoy compra al romper 51.691,63 (stop 50.581,82, 5R 57.240,69). B042 en vivo: BTC 0 casos, 0R (hoy solo venta stop 42.507, stop 43.616,81, objetivo 36.957,94); ETH 0 casos, 0R (solo venta stop 1.304,55, stop 1.343,19, objetivo 1.111,35). El 31-12 los dos rompieron su máximo de 20 días con la compra no permitida por la SMA 200; las dos habrían perdido 1R. Estudio e) swap de B042: positiva en los dos tramos con 0 a 50 % anual; tasa real de Exness sin confirmar. Sin hipótesis nueva (45 de BTC; 0 variantes nuevas de la regla, 5 tasas de swap).

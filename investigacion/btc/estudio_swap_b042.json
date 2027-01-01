@@ -1,0 +1,653 @@
+{
+ "estudio": "Swap y costo real de B042",
+ "fecha": "2027-01-01",
+ "resultado": {
+  "regla": {
+   "muestra": {
+    "exness_2pb": {
+     "0%": {
+      "n": 246,
+      "aciertos_pct": 31.7,
+      "RB": 3.09,
+      "equilibrio_pct": 24.4,
+      "R_medio": 0.292,
+      "t": 2.14,
+      "R_total": 71.9,
+      "semanas_pos_pct": 34.9,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 8,
+      "peor_caida_R": -22.6
+     },
+     "10%": {
+      "n": 246,
+      "aciertos_pct": 31.7,
+      "RB": 3.05,
+      "equilibrio_pct": 24.7,
+      "R_medio": 0.281,
+      "t": 2.07,
+      "R_total": 69.2,
+      "semanas_pos_pct": 34.9,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 8,
+      "peor_caida_R": -22.8
+     },
+     "20%": {
+      "n": 246,
+      "aciertos_pct": 31.7,
+      "RB": 3.01,
+      "equilibrio_pct": 24.9,
+      "R_medio": 0.271,
+      "t": 2.0,
+      "R_total": 66.6,
+      "semanas_pos_pct": 34.0,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 8,
+      "peor_caida_R": -23.1
+     },
+     "30%": {
+      "n": 246,
+      "aciertos_pct": 30.9,
+      "RB": 3.09,
+      "equilibrio_pct": 24.5,
+      "R_medio": 0.26,
+      "t": 1.92,
+      "R_total": 63.9,
+      "semanas_pos_pct": 34.0,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 17,
+      "peor_caida_R": -23.3
+     },
+     "50%": {
+      "n": 246,
+      "aciertos_pct": 30.9,
+      "RB": 3.01,
+      "equilibrio_pct": 24.9,
+      "R_medio": 0.238,
+      "t": 1.77,
+      "R_total": 58.6,
+      "semanas_pos_pct": 33.0,
+      "meses_pos_pct": 33.3,
+      "peor_racha": 17,
+      "peor_caida_R": -23.8
+     }
+    },
+    "perp_10pb": {
+     "0%": {
+      "n": 246,
+      "aciertos_pct": 31.3,
+      "RB": 2.98,
+      "equilibrio_pct": 25.1,
+      "R_medio": 0.252,
+      "t": 1.85,
+      "R_total": 61.9,
+      "semanas_pos_pct": 33.0,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 8,
+      "peor_caida_R": -23.5
+     },
+     "10%": {
+      "n": 246,
+      "aciertos_pct": 31.3,
+      "RB": 2.95,
+      "equilibrio_pct": 25.3,
+      "R_medio": 0.241,
+      "t": 1.77,
+      "R_total": 59.2,
+      "semanas_pos_pct": 32.1,
+      "meses_pos_pct": 33.3,
+      "peor_racha": 8,
+      "peor_caida_R": -23.8
+     },
+     "20%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 3.02,
+      "equilibrio_pct": 24.9,
+      "R_medio": 0.23,
+      "t": 1.7,
+      "R_total": 56.6,
+      "semanas_pos_pct": 32.1,
+      "meses_pos_pct": 33.3,
+      "peor_racha": 17,
+      "peor_caida_R": -24.0
+     },
+     "30%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 2.98,
+      "equilibrio_pct": 25.1,
+      "R_medio": 0.219,
+      "t": 1.62,
+      "R_total": 53.9,
+      "semanas_pos_pct": 32.1,
+      "meses_pos_pct": 33.3,
+      "peor_racha": 17,
+      "peor_caida_R": -24.3
+     },
+     "50%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 2.91,
+      "equilibrio_pct": 25.6,
+      "R_medio": 0.197,
+      "t": 1.47,
+      "R_total": 48.6,
+      "semanas_pos_pct": 32.1,
+      "meses_pos_pct": 33.3,
+      "peor_racha": 17,
+      "peor_caida_R": -24.8
+     }
+    },
+    "noches": {
+     "distribucion": {
+      "0": 147,
+      "1": 42,
+      "2": 27,
+      "3": 21,
+      "4": 9
+     },
+     "media": 0.79,
+     "paga_pct": 40.2,
+     "media_ganadoras": 1.73,
+     "media_perdedoras": 0.36,
+     "tasa_anual_que_la_deja_en_cero_pct": 270.0
+    },
+    "por_lado_20%": {
+     "compras": {
+      "n": 182,
+      "aciertos_pct": 31.9,
+      "RB": 3.13,
+      "equilibrio_pct": 24.2,
+      "R_medio": 0.317,
+      "t": 1.97,
+      "R_total": 57.7,
+      "semanas_pos_pct": 34.7,
+      "meses_pos_pct": 40.5,
+      "peor_racha": 8,
+      "peor_caida_R": -22.2
+     },
+     "ventas": {
+      "n": 64,
+      "aciertos_pct": 31.2,
+      "RB": 2.65,
+      "equilibrio_pct": 27.4,
+      "R_medio": 0.138,
+      "t": 0.55,
+      "R_total": 8.9,
+      "semanas_pos_pct": 32.3,
+      "meses_pos_pct": 33.3,
+      "peor_racha": 8,
+      "peor_caida_R": -8.3
+     }
+    },
+    "por_anio_20%": {
+     "2019": -0.068,
+     "2020": 0.533,
+     "2021": -0.176,
+     "2022": 0.397,
+     "2023": 0.192,
+     "2024": 0.594
+    },
+    "stop_pb_mediana": 208
+   },
+   "validacion": {
+    "exness_2pb": {
+     "0%": {
+      "n": 130,
+      "aciertos_pct": 36.9,
+      "RB": 2.68,
+      "equilibrio_pct": 27.2,
+      "R_medio": 0.353,
+      "t": 1.95,
+      "R_total": 45.9,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "peor_racha": 10,
+      "peor_caida_R": -12.4
+     },
+     "10%": {
+      "n": 130,
+      "aciertos_pct": 36.9,
+      "RB": 2.62,
+      "equilibrio_pct": 27.6,
+      "R_medio": 0.333,
+      "t": 1.85,
+      "R_total": 43.3,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "peor_racha": 10,
+      "peor_caida_R": -12.8
+     },
+     "20%": {
+      "n": 130,
+      "aciertos_pct": 36.2,
+      "RB": 2.64,
+      "equilibrio_pct": 27.4,
+      "R_medio": 0.313,
+      "t": 1.75,
+      "R_total": 40.7,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "peor_racha": 10,
+      "peor_caida_R": -13.6
+     },
+     "30%": {
+      "n": 130,
+      "aciertos_pct": 36.2,
+      "RB": 2.58,
+      "equilibrio_pct": 27.9,
+      "R_medio": 0.294,
+      "t": 1.64,
+      "R_total": 38.2,
+      "semanas_pos_pct": 42.6,
+      "meses_pos_pct": 44.0,
+      "peor_racha": 10,
+      "peor_caida_R": -14.4
+     },
+     "50%": {
+      "n": 130,
+      "aciertos_pct": 34.6,
+      "RB": 2.63,
+      "equilibrio_pct": 27.6,
+      "R_medio": 0.254,
+      "t": 1.43,
+      "R_total": 33.0,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 44.0,
+      "peor_racha": 11,
+      "peor_caida_R": -15.9
+     }
+    },
+    "perp_10pb": {
+     "0%": {
+      "n": 130,
+      "aciertos_pct": 36.9,
+      "RB": 2.5,
+      "equilibrio_pct": 28.6,
+      "R_medio": 0.303,
+      "t": 1.67,
+      "R_total": 39.3,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "peor_racha": 10,
+      "peor_caida_R": -14.5
+     },
+     "10%": {
+      "n": 130,
+      "aciertos_pct": 36.2,
+      "RB": 2.53,
+      "equilibrio_pct": 28.4,
+      "R_medio": 0.283,
+      "t": 1.57,
+      "R_total": 36.8,
+      "semanas_pos_pct": 42.6,
+      "meses_pos_pct": 44.0,
+      "peor_racha": 10,
+      "peor_caida_R": -15.2
+     },
+     "20%": {
+      "n": 130,
+      "aciertos_pct": 36.2,
+      "RB": 2.47,
+      "equilibrio_pct": 28.9,
+      "R_medio": 0.263,
+      "t": 1.46,
+      "R_total": 34.2,
+      "semanas_pos_pct": 42.6,
+      "meses_pos_pct": 44.0,
+      "peor_racha": 10,
+      "peor_caida_R": -16.0
+     },
+     "30%": {
+      "n": 130,
+      "aciertos_pct": 35.4,
+      "RB": 2.49,
+      "equilibrio_pct": 28.7,
+      "R_medio": 0.243,
+      "t": 1.36,
+      "R_total": 31.6,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 44.0,
+      "peor_racha": 11,
+      "peor_caida_R": -16.8
+     },
+     "50%": {
+      "n": 130,
+      "aciertos_pct": 34.6,
+      "RB": 2.45,
+      "equilibrio_pct": 29.0,
+      "R_medio": 0.203,
+      "t": 1.15,
+      "R_total": 26.4,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 40.0,
+      "peor_racha": 11,
+      "peor_caida_R": -18.3
+     }
+    },
+    "noches": {
+     "distribucion": {
+      "0": 64,
+      "1": 25,
+      "2": 12,
+      "3": 18,
+      "4": 11
+     },
+     "media": 1.13,
+     "paga_pct": 50.8,
+     "media_ganadoras": 2.19,
+     "media_perdedoras": 0.51,
+     "tasa_anual_que_la_deja_en_cero_pct": 178.0
+    },
+    "por_lado_20%": {
+     "compras": {
+      "n": 76,
+      "aciertos_pct": 31.6,
+      "RB": 2.44,
+      "equilibrio_pct": 29.1,
+      "R_medio": 0.085,
+      "t": 0.4,
+      "R_total": 6.5,
+      "semanas_pos_pct": 34.4,
+      "meses_pos_pct": 40.0,
+      "peor_racha": 10,
+      "peor_caida_R": -13.5
+     },
+     "ventas": {
+      "n": 54,
+      "aciertos_pct": 42.6,
+      "RB": 2.85,
+      "equilibrio_pct": 26.0,
+      "R_medio": 0.635,
+      "t": 2.05,
+      "R_total": 34.3,
+      "semanas_pos_pct": 56.5,
+      "meses_pos_pct": 53.3,
+      "peor_racha": 5,
+      "peor_caida_R": -5.3
+     }
+    },
+    "por_anio_20%": {
+     "2024": 0.33,
+     "2025": -0.125,
+     "2026": 0.798
+    },
+    "stop_pb_mediana": 169
+   }
+  },
+  "invertida": {
+   "muestra": {
+    "exness_2pb": {
+     "0%": {
+      "n": 246,
+      "aciertos_pct": 31.3,
+      "RB": 1.77,
+      "equilibrio_pct": 36.1,
+      "R_medio": -0.128,
+      "t": -1.36,
+      "R_total": -31.6,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 21,
+      "peor_caida_R": -43.3
+     },
+     "10%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 1.79,
+      "equilibrio_pct": 35.8,
+      "R_medio": -0.143,
+      "t": -1.52,
+      "R_total": -35.1,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 21,
+      "peor_caida_R": -46.4
+     },
+     "20%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 1.75,
+      "equilibrio_pct": 36.4,
+      "R_medio": -0.157,
+      "t": -1.68,
+      "R_total": -38.7,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 21,
+      "peor_caida_R": -49.6
+     },
+     "30%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 1.71,
+      "equilibrio_pct": 37.0,
+      "R_medio": -0.171,
+      "t": -1.85,
+      "R_total": -42.2,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 21,
+      "peor_caida_R": -52.8
+     },
+     "50%": {
+      "n": 246,
+      "aciertos_pct": 29.7,
+      "RB": 1.68,
+      "equilibrio_pct": 37.3,
+      "R_medio": -0.2,
+      "t": -2.18,
+      "R_total": -49.2,
+      "semanas_pos_pct": 37.7,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 21,
+      "peor_caida_R": -59.1
+     }
+    },
+    "perp_10pb": {
+     "0%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 1.72,
+      "equilibrio_pct": 36.7,
+      "R_medio": -0.169,
+      "t": -1.79,
+      "R_total": -41.6,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 38.9,
+      "peor_racha": 21,
+      "peor_caida_R": -52.7
+     },
+     "10%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 1.68,
+      "equilibrio_pct": 37.3,
+      "R_medio": -0.183,
+      "t": -1.95,
+      "R_total": -45.1,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 21,
+      "peor_caida_R": -55.9
+     },
+     "20%": {
+      "n": 246,
+      "aciertos_pct": 30.5,
+      "RB": 1.64,
+      "equilibrio_pct": 37.9,
+      "R_medio": -0.198,
+      "t": -2.12,
+      "R_total": -48.7,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 21,
+      "peor_caida_R": -59.0
+     },
+     "30%": {
+      "n": 246,
+      "aciertos_pct": 30.1,
+      "RB": 1.63,
+      "equilibrio_pct": 38.0,
+      "R_medio": -0.212,
+      "t": -2.28,
+      "R_total": -52.2,
+      "semanas_pos_pct": 37.7,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 21,
+      "peor_caida_R": -62.2
+     },
+     "50%": {
+      "n": 246,
+      "aciertos_pct": 29.7,
+      "RB": 1.58,
+      "equilibrio_pct": 38.8,
+      "R_medio": -0.241,
+      "t": -2.62,
+      "R_total": -59.3,
+      "semanas_pos_pct": 37.7,
+      "meses_pos_pct": 37.0,
+      "peor_racha": 21,
+      "peor_caida_R": -68.5
+     }
+    }
+   },
+   "validacion": {
+    "exness_2pb": {
+     "0%": {
+      "n": 130,
+      "aciertos_pct": 29.2,
+      "RB": 1.63,
+      "equilibrio_pct": 38.0,
+      "R_medio": -0.221,
+      "t": -1.92,
+      "R_total": -28.7,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 44.0,
+      "peor_racha": 9,
+      "peor_caida_R": -41.9
+     },
+     "10%": {
+      "n": 130,
+      "aciertos_pct": 29.2,
+      "RB": 1.57,
+      "equilibrio_pct": 38.9,
+      "R_medio": -0.24,
+      "t": -2.1,
+      "R_total": -31.2,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 40.0,
+      "peor_racha": 9,
+      "peor_caida_R": -43.8
+     },
+     "20%": {
+      "n": 130,
+      "aciertos_pct": 28.5,
+      "RB": 1.57,
+      "equilibrio_pct": 38.9,
+      "R_medio": -0.258,
+      "t": -2.29,
+      "R_total": -33.6,
+      "semanas_pos_pct": 38.9,
+      "meses_pos_pct": 40.0,
+      "peor_racha": 12,
+      "peor_caida_R": -45.7
+     },
+     "30%": {
+      "n": 130,
+      "aciertos_pct": 28.5,
+      "RB": 1.51,
+      "equilibrio_pct": 39.8,
+      "R_medio": -0.277,
+      "t": -2.49,
+      "R_total": -36.0,
+      "semanas_pos_pct": 37.0,
+      "meses_pos_pct": 36.0,
+      "peor_racha": 12,
+      "peor_caida_R": -47.7
+     },
+     "50%": {
+      "n": 130,
+      "aciertos_pct": 27.7,
+      "RB": 1.45,
+      "equilibrio_pct": 40.7,
+      "R_medio": -0.315,
+      "t": -2.89,
+      "R_total": -40.9,
+      "semanas_pos_pct": 37.0,
+      "meses_pos_pct": 36.0,
+      "peor_racha": 12,
+      "peor_caida_R": -51.5
+     }
+    },
+    "perp_10pb": {
+     "0%": {
+      "n": 130,
+      "aciertos_pct": 29.2,
+      "RB": 1.5,
+      "equilibrio_pct": 40.0,
+      "R_medio": -0.272,
+      "t": -2.35,
+      "R_total": -35.3,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 40.0,
+      "peor_racha": 9,
+      "peor_caida_R": -47.5
+     },
+     "10%": {
+      "n": 130,
+      "aciertos_pct": 29.2,
+      "RB": 1.45,
+      "equilibrio_pct": 40.9,
+      "R_medio": -0.29,
+      "t": -2.54,
+      "R_total": -37.7,
+      "semanas_pos_pct": 37.0,
+      "meses_pos_pct": 32.0,
+      "peor_racha": 9,
+      "peor_caida_R": -49.4
+     },
+     "20%": {
+      "n": 130,
+      "aciertos_pct": 28.5,
+      "RB": 1.45,
+      "equilibrio_pct": 40.9,
+      "R_medio": -0.309,
+      "t": -2.74,
+      "R_total": -40.2,
+      "semanas_pos_pct": 37.0,
+      "meses_pos_pct": 32.0,
+      "peor_racha": 12,
+      "peor_caida_R": -51.3
+     },
+     "30%": {
+      "n": 130,
+      "aciertos_pct": 28.5,
+      "RB": 1.39,
+      "equilibrio_pct": 41.8,
+      "R_medio": -0.328,
+      "t": -2.94,
+      "R_total": -42.6,
+      "semanas_pos_pct": 35.2,
+      "meses_pos_pct": 32.0,
+      "peor_racha": 12,
+      "peor_caida_R": -53.2
+     },
+     "50%": {
+      "n": 130,
+      "aciertos_pct": 26.9,
+      "RB": 1.39,
+      "equilibrio_pct": 41.9,
+      "R_medio": -0.365,
+      "t": -3.35,
+      "R_total": -47.5,
+      "semanas_pos_pct": 29.6,
+      "meses_pos_pct": 32.0,
+      "peor_racha": 12,
+      "peor_caida_R": -57.0
+     }
+    }
+   }
+  }
+ }
+}
