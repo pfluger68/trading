@@ -1,0 +1,1528 @@
+{
+ "estudio": "B042 con salida parcial",
+ "fecha": "2027-01-02",
+ "gestiones": [
+  "unica5R",
+  "mitad2R",
+  "be2R",
+  "be2R_pesimista"
+ ],
+ "resultado": {
+  "BTC": {
+   "muestra": {
+    "unica5R": {
+     "exness_2pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 31.7,
+      "RB": 3.09,
+      "equilibrio_pct": 24.4,
+      "R_medio": 0.292,
+      "t": 2.14,
+      "R_total": 71.9,
+      "desvio_R": 2.14,
+      "peor_caida_R": -22.6,
+      "R_total_sobre_caida": 3.18,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 34.9,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -5.9,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "perp_10pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 31.3,
+      "RB": 2.98,
+      "equilibrio_pct": 25.1,
+      "R_medio": 0.252,
+      "t": 1.85,
+      "R_total": 61.9,
+      "desvio_R": 2.13,
+      "peor_caida_R": -23.5,
+      "R_total_sobre_caida": 2.63,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 33.0,
+      "meses_pos_pct": 37.0,
+      "meses_pos_pct_contando_vacios": 33.9,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.4,
+      "n_meses": 54,
+      "meses_pos": 20
+     },
+     "exness_swap20": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 31.7,
+      "RB": 3.01,
+      "equilibrio_pct": 24.9,
+      "R_medio": 0.271,
+      "t": 2.0,
+      "R_total": 66.6,
+      "desvio_R": 2.13,
+      "peor_caida_R": -23.1,
+      "R_total_sobre_caida": 2.88,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 34.0,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.2,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "invertida_R_medio": -0.128,
+     "por_anio": {
+      "2019": -0.8,
+      "2020": 34.2,
+      "2021": -8.0,
+      "2022": 17.1,
+      "2023": 10.0,
+      "2024": 19.4
+     },
+     "por_lado": {
+      "compras": 0.34,
+      "ventas": 0.157
+     }
+    },
+    "mitad2R": {
+     "exness_2pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 37.8,
+      "RB": 2.1,
+      "equilibrio_pct": 32.3,
+      "R_medio": 0.169,
+      "t": 1.58,
+      "R_total": 41.6,
+      "desvio_R": 1.68,
+      "peor_caida_R": -19.6,
+      "R_total_sobre_caida": 2.13,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 40.6,
+      "meses_pos_pct": 40.7,
+      "meses_pos_pct_contando_vacios": 37.3,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -5.9,
+      "n_meses": 54,
+      "meses_pos": 22
+     },
+     "perp_10pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 37.4,
+      "RB": 2.01,
+      "equilibrio_pct": 33.2,
+      "R_medio": 0.128,
+      "t": 1.2,
+      "R_total": 31.6,
+      "desvio_R": 1.67,
+      "peor_caida_R": -20.5,
+      "R_total_sobre_caida": 1.54,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 39.6,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.4,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "exness_swap20": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 37.8,
+      "RB": 2.05,
+      "equilibrio_pct": 32.8,
+      "R_medio": 0.152,
+      "t": 1.43,
+      "R_total": 37.4,
+      "desvio_R": 1.67,
+      "peor_caida_R": -20.0,
+      "R_total_sobre_caida": 1.87,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 40.6,
+      "meses_pos_pct": 40.7,
+      "meses_pos_pct_contando_vacios": 37.3,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.2,
+      "n_meses": 54,
+      "meses_pos": 22
+     },
+     "invertida_R_medio": -0.081,
+     "por_anio": {
+      "2019": -0.5,
+      "2020": 21.9,
+      "2021": -9.8,
+      "2022": 11.6,
+      "2023": 6.2,
+      "2024": 12.3
+     },
+     "por_lado": {
+      "compras": 0.187,
+      "ventas": 0.119
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.123,
+      "ic95_R": [
+       -0.223,
+       -0.016
+      ],
+      "dif_meses_pos_pp": 1.9,
+      "ic95_meses_pp": [
+       -5.6,
+       9.3
+      ],
+      "mejoran": 25,
+      "empeoran": 52
+     }
+    },
+    "be2R": {
+     "exness_2pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 30.5,
+      "RB": 3.47,
+      "equilibrio_pct": 22.4,
+      "R_medio": 0.322,
+      "t": 2.4,
+      "R_total": 79.2,
+      "desvio_R": 2.11,
+      "peor_caida_R": -24.0,
+      "R_total_sobre_caida": 3.29,
+      "peor_racha": 13,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 33.0,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -5.9,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "perp_10pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 30.1,
+      "RB": 3.34,
+      "equilibrio_pct": 23.0,
+      "R_medio": 0.281,
+      "t": 2.1,
+      "R_total": 69.2,
+      "desvio_R": 2.1,
+      "peor_caida_R": -25.1,
+      "R_total_sobre_caida": 2.76,
+      "peor_racha": 13,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 31.1,
+      "meses_pos_pct": 37.0,
+      "meses_pos_pct_contando_vacios": 33.9,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.4,
+      "n_meses": 54,
+      "meses_pos": 20
+     },
+     "exness_swap20": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 30.5,
+      "RB": 3.38,
+      "equilibrio_pct": 22.8,
+      "R_medio": 0.302,
+      "t": 2.26,
+      "R_total": 74.2,
+      "desvio_R": 2.1,
+      "peor_caida_R": -24.5,
+      "R_total_sobre_caida": 3.03,
+      "peor_racha": 13,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 32.1,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.2,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "invertida_R_medio": -0.128,
+     "por_anio": {
+      "2019": 1.2,
+      "2020": 39.2,
+      "2021": -10.1,
+      "2022": 18.1,
+      "2023": 10.4,
+      "2024": 20.4
+     },
+     "por_lado": {
+      "compras": 0.355,
+      "ventas": 0.228
+     },
+     "contra_unica": {
+      "dif_R_medio": 0.03,
+      "ic95_R": [
+       -0.01,
+       0.071
+      ],
+      "dif_meses_pos_pp": 0.0,
+      "ic95_meses_pp": [
+       0.0,
+       0.0
+      ],
+      "mejoran": 15,
+      "empeoran": 3
+     }
+    },
+    "be2R_pesimista": {
+     "exness_2pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 30.5,
+      "RB": 3.47,
+      "equilibrio_pct": 22.4,
+      "R_medio": 0.322,
+      "t": 2.4,
+      "R_total": 79.2,
+      "desvio_R": 2.11,
+      "peor_caida_R": -24.0,
+      "R_total_sobre_caida": 3.29,
+      "peor_racha": 13,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 33.0,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -5.9,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "perp_10pb": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 30.1,
+      "RB": 3.34,
+      "equilibrio_pct": 23.0,
+      "R_medio": 0.281,
+      "t": 2.1,
+      "R_total": 69.2,
+      "desvio_R": 2.1,
+      "peor_caida_R": -25.1,
+      "R_total_sobre_caida": 2.76,
+      "peor_racha": 13,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 31.1,
+      "meses_pos_pct": 37.0,
+      "meses_pos_pct_contando_vacios": 33.9,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.4,
+      "n_meses": 54,
+      "meses_pos": 20
+     },
+     "exness_swap20": {
+      "n": 246,
+      "por_semana": 0.97,
+      "aciertos_pct": 30.5,
+      "RB": 3.38,
+      "equilibrio_pct": 22.8,
+      "R_medio": 0.302,
+      "t": 2.26,
+      "R_total": 74.2,
+      "desvio_R": 2.1,
+      "peor_caida_R": -24.5,
+      "R_total_sobre_caida": 3.03,
+      "peor_racha": 13,
+      "racha_sin_ganar_menos_0.5R": 7,
+      "semanas_pos_pct": 32.1,
+      "meses_pos_pct": 38.9,
+      "meses_pos_pct_contando_vacios": 35.6,
+      "trimestres_pos_pct": 55.0,
+      "peor_mes_R": -6.2,
+      "n_meses": 54,
+      "meses_pos": 21
+     },
+     "invertida_R_medio": -0.138,
+     "por_anio": {
+      "2019": 1.2,
+      "2020": 39.2,
+      "2021": -10.1,
+      "2022": 18.1,
+      "2023": 10.4,
+      "2024": 20.4
+     },
+     "por_lado": {
+      "compras": 0.355,
+      "ventas": 0.228
+     },
+     "contra_unica": {
+      "dif_R_medio": 0.03,
+      "ic95_R": [
+       -0.01,
+       0.072
+      ],
+      "dif_meses_pos_pp": 0.0,
+      "ic95_meses_pp": [
+       0.0,
+       0.0
+      ],
+      "mejoran": 15,
+      "empeoran": 3
+     }
+    },
+    "recorrido": {
+     "llegan_2R": 77,
+     "pct": 31.3,
+     "de_esas_5R": 31,
+     "de_esas_stop": 13,
+     "de_esas_tiempo": 33,
+     "de_esas_R_bruto_medio_final": 2.79,
+     "de_esas_tiempo_R_medio": 2.2
+    },
+    "azar": {
+     "unica5R": {
+      "media": 0.027,
+      "p95": 0.204
+     },
+     "mitad2R": {
+      "media": 0.007,
+      "p95": 0.161
+     },
+     "be2R": {
+      "media": 0.026,
+      "p95": 0.183
+     }
+    }
+   },
+   "validacion": {
+    "unica5R": {
+     "exness_2pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 36.9,
+      "RB": 2.68,
+      "equilibrio_pct": 27.2,
+      "R_medio": 0.353,
+      "t": 1.95,
+      "R_total": 45.9,
+      "desvio_R": 2.06,
+      "peor_caida_R": -12.4,
+      "R_total_sobre_caida": 3.71,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "meses_pos_pct_contando_vacios": 40.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -8.0,
+      "n_meses": 25,
+      "meses_pos": 12
+     },
+     "perp_10pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 36.9,
+      "RB": 2.5,
+      "equilibrio_pct": 28.6,
+      "R_medio": 0.303,
+      "t": 1.67,
+      "R_total": 39.3,
+      "desvio_R": 2.06,
+      "peor_caida_R": -14.5,
+      "R_total_sobre_caida": 2.72,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "meses_pos_pct_contando_vacios": 40.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -8.5,
+      "n_meses": 25,
+      "meses_pos": 12
+     },
+     "exness_swap20": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 36.2,
+      "RB": 2.64,
+      "equilibrio_pct": 27.4,
+      "R_medio": 0.313,
+      "t": 1.75,
+      "R_total": 40.7,
+      "desvio_R": 2.05,
+      "peor_caida_R": -13.6,
+      "R_total_sobre_caida": 3.0,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 44.4,
+      "meses_pos_pct": 48.0,
+      "meses_pos_pct_contando_vacios": 40.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -8.2,
+      "n_meses": 25,
+      "meses_pos": 12
+     },
+     "invertida_R_medio": -0.221,
+     "por_anio": {
+      "2024": 14.5,
+      "2025": -3.7,
+      "2026": 35.1
+     },
+     "por_lado": {
+      "compras": 0.127,
+      "ventas": 0.672
+     }
+    },
+    "mitad2R": {
+     "exness_2pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 40.0,
+      "RB": 2.09,
+      "equilibrio_pct": 32.4,
+      "R_medio": 0.23,
+      "t": 1.59,
+      "R_total": 29.9,
+      "desvio_R": 1.65,
+      "peor_caida_R": -12.6,
+      "R_total_sobre_caida": 2.37,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 50.0,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -6.5,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "perp_10pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 40.0,
+      "RB": 1.94,
+      "equilibrio_pct": 34.1,
+      "R_medio": 0.179,
+      "t": 1.24,
+      "R_total": 23.3,
+      "desvio_R": 1.65,
+      "peor_caida_R": -14.8,
+      "R_total_sobre_caida": 1.58,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 50.0,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.0,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "exness_swap20": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 40.0,
+      "RB": 2.0,
+      "equilibrio_pct": 33.4,
+      "R_medio": 0.198,
+      "t": 1.38,
+      "R_total": 25.8,
+      "desvio_R": 1.64,
+      "peor_caida_R": -13.8,
+      "R_total_sobre_caida": 1.87,
+      "peor_racha": 8,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 50.0,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -6.7,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "invertida_R_medio": -0.132,
+     "por_anio": {
+      "2024": 11.0,
+      "2025": -1.6,
+      "2026": 20.5
+     },
+     "por_lado": {
+      "compras": 0.047,
+      "ventas": 0.488
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.123,
+      "ic95_R": [
+       -0.25,
+       -0.001
+      ],
+      "dif_meses_pos_pp": 4.0,
+      "ic95_meses_pp": [
+       0.0,
+       12.0
+      ],
+      "mejoran": 16,
+      "empeoran": 25
+     }
+    },
+    "be2R": {
+     "exness_2pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 33.8,
+      "RB": 3.08,
+      "equilibrio_pct": 24.5,
+      "R_medio": 0.338,
+      "t": 1.9,
+      "R_total": 44.0,
+      "desvio_R": 2.03,
+      "peor_caida_R": -12.8,
+      "R_total_sobre_caida": 3.45,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.0,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "perp_10pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 33.8,
+      "RB": 2.86,
+      "equilibrio_pct": 25.9,
+      "R_medio": 0.288,
+      "t": 1.61,
+      "R_total": 37.4,
+      "desvio_R": 2.03,
+      "peor_caida_R": -14.9,
+      "R_total_sobre_caida": 2.5,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.5,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "exness_swap20": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 33.8,
+      "RB": 2.93,
+      "equilibrio_pct": 25.4,
+      "R_medio": 0.301,
+      "t": 1.7,
+      "R_total": 39.1,
+      "desvio_R": 2.02,
+      "peor_caida_R": -13.9,
+      "R_total_sobre_caida": 2.81,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.1,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "invertida_R_medio": -0.187,
+     "por_anio": {
+      "2024": 16.5,
+      "2025": -5.2,
+      "2026": 32.6
+     },
+     "por_lado": {
+      "compras": 0.166,
+      "ventas": 0.58
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.015,
+      "ic95_R": [
+       -0.086,
+       0.045
+      ],
+      "dif_meses_pos_pp": 4.0,
+      "ic95_meses_pp": [
+       0.0,
+       12.0
+      ],
+      "mejoran": 4,
+      "empeoran": 4
+     }
+    },
+    "be2R_pesimista": {
+     "exness_2pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 33.1,
+      "RB": 3.05,
+      "equilibrio_pct": 24.7,
+      "R_medio": 0.3,
+      "t": 1.72,
+      "R_total": 39.0,
+      "desvio_R": 1.99,
+      "peor_caida_R": -12.8,
+      "R_total_sobre_caida": 3.05,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.0,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "perp_10pb": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 33.1,
+      "RB": 2.83,
+      "equilibrio_pct": 26.1,
+      "R_medio": 0.249,
+      "t": 1.43,
+      "R_total": 32.4,
+      "desvio_R": 1.99,
+      "peor_caida_R": -14.9,
+      "R_total_sobre_caida": 2.17,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.5,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "exness_swap20": {
+      "n": 130,
+      "por_semana": 1.03,
+      "aciertos_pct": 33.1,
+      "RB": 2.91,
+      "equilibrio_pct": 25.6,
+      "R_medio": 0.263,
+      "t": 1.52,
+      "R_total": 34.2,
+      "desvio_R": 1.97,
+      "peor_caida_R": -13.9,
+      "R_total_sobre_caida": 2.46,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 8,
+      "semanas_pos_pct": 40.7,
+      "meses_pos_pct": 52.0,
+      "meses_pos_pct_contando_vacios": 43.3,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -7.1,
+      "n_meses": 25,
+      "meses_pos": 13
+     },
+     "invertida_R_medio": -0.187,
+     "por_anio": {
+      "2024": 16.5,
+      "2025": -5.2,
+      "2026": 27.6
+     },
+     "por_lado": {
+      "compras": 0.1,
+      "ventas": 0.58
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.053,
+      "ic95_R": [
+       -0.171,
+       0.032
+      ],
+      "dif_meses_pos_pp": 4.0,
+      "ic95_meses_pp": [
+       0.0,
+       12.0
+      ],
+      "mejoran": 4,
+      "empeoran": 5
+     }
+    },
+    "recorrido": {
+     "llegan_2R": 41,
+     "pct": 31.5,
+     "de_esas_5R": 15,
+     "de_esas_stop": 4,
+     "de_esas_tiempo": 22,
+     "de_esas_R_bruto_medio_final": 2.78,
+     "de_esas_tiempo_R_medio": 1.96
+    },
+    "azar": {
+     "unica5R": {
+      "media": 0.027,
+      "p95": 0.258
+     },
+     "mitad2R": {
+      "media": 0.018,
+      "p95": 0.201
+     },
+     "be2R": {
+      "media": 0.033,
+      "p95": 0.272
+     }
+    }
+   }
+  },
+  "ETH": {
+   "muestra": {
+    "unica5R": {
+     "exness_2pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 32.6,
+      "RB": 2.64,
+      "equilibrio_pct": 27.5,
+      "R_medio": 0.186,
+      "t": 1.59,
+      "R_total": 53.4,
+      "desvio_R": 1.99,
+      "peor_caida_R": -17.0,
+      "R_total_sobre_caida": 3.14,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 14,
+      "semanas_pos_pct": 34.5,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 50.0,
+      "peor_mes_R": -7.0,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "perp_10pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 32.6,
+      "RB": 2.52,
+      "equilibrio_pct": 28.4,
+      "R_medio": 0.153,
+      "t": 1.31,
+      "R_total": 44.2,
+      "desvio_R": 1.99,
+      "peor_caida_R": -19.4,
+      "R_total_sobre_caida": 2.28,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 14,
+      "semanas_pos_pct": 32.8,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -7.2,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "exness_swap20": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 32.6,
+      "RB": 2.58,
+      "equilibrio_pct": 28.0,
+      "R_medio": 0.167,
+      "t": 1.44,
+      "R_total": 48.2,
+      "desvio_R": 1.97,
+      "peor_caida_R": -18.0,
+      "R_total_sobre_caida": 2.68,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 14,
+      "semanas_pos_pct": 32.8,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -7.0,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "invertida_R_medio": -0.24,
+     "por_anio": {
+      "2019": 6.0,
+      "2020": 39.6,
+      "2021": 3.0,
+      "2022": 10.4,
+      "2023": -2.0,
+      "2024": -3.6
+     },
+     "por_lado": {
+      "compras": 0.185,
+      "ventas": 0.188
+     }
+    },
+    "mitad2R": {
+     "exness_2pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 36.8,
+      "RB": 1.99,
+      "equilibrio_pct": 33.4,
+      "R_medio": 0.101,
+      "t": 1.08,
+      "R_total": 29.1,
+      "desvio_R": 1.6,
+      "peor_caida_R": -17.1,
+      "R_total_sobre_caida": 1.71,
+      "peor_racha": 9,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 40.3,
+      "meses_pos_pct": 44.6,
+      "meses_pos_pct_contando_vacios": 38.5,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -5.5,
+      "n_meses": 56,
+      "meses_pos": 25
+     },
+     "perp_10pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 36.8,
+      "RB": 1.9,
+      "equilibrio_pct": 34.5,
+      "R_medio": 0.069,
+      "t": 0.73,
+      "R_total": 19.9,
+      "desvio_R": 1.59,
+      "peor_caida_R": -20.9,
+      "R_total_sobre_caida": 0.95,
+      "peor_racha": 9,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 39.5,
+      "meses_pos_pct": 44.6,
+      "meses_pos_pct_contando_vacios": 38.5,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -5.7,
+      "n_meses": 56,
+      "meses_pos": 25
+     },
+     "exness_swap20": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 36.8,
+      "RB": 1.95,
+      "equilibrio_pct": 33.9,
+      "R_medio": 0.086,
+      "t": 0.92,
+      "R_total": 24.8,
+      "desvio_R": 1.59,
+      "peor_caida_R": -18.5,
+      "R_total_sobre_caida": 1.34,
+      "peor_racha": 9,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 38.7,
+      "meses_pos_pct": 44.6,
+      "meses_pos_pct_contando_vacios": 38.5,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -5.5,
+      "n_meses": 56,
+      "meses_pos": 25
+     },
+     "invertida_R_medio": -0.18,
+     "por_anio": {
+      "2019": 5.3,
+      "2020": 27.3,
+      "2021": -0.6,
+      "2022": 6.5,
+      "2023": -5.3,
+      "2024": -4.0
+     },
+     "por_lado": {
+      "compras": 0.092,
+      "ventas": 0.133
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.084,
+      "ic95_R": [
+       -0.167,
+       -0.002
+      ],
+      "dif_meses_pos_pp": 3.6,
+      "ic95_meses_pp": [
+       -3.6,
+       10.7
+      ],
+      "mejoran": 32,
+      "empeoran": 53
+     }
+    },
+    "be2R": {
+     "exness_2pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 28.5,
+      "RB": 3.24,
+      "equilibrio_pct": 23.6,
+      "R_medio": 0.181,
+      "t": 1.57,
+      "R_total": 52.0,
+      "desvio_R": 1.95,
+      "peor_caida_R": -18.6,
+      "R_total_sobre_caida": 2.8,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 31.9,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -6.0,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "perp_10pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 28.5,
+      "RB": 3.09,
+      "equilibrio_pct": 24.5,
+      "R_medio": 0.148,
+      "t": 1.29,
+      "R_total": 42.8,
+      "desvio_R": 1.95,
+      "peor_caida_R": -21.9,
+      "R_total_sobre_caida": 1.95,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 31.1,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 40.9,
+      "peor_mes_R": -6.2,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "exness_swap20": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 28.5,
+      "RB": 3.16,
+      "equilibrio_pct": 24.0,
+      "R_medio": 0.164,
+      "t": 1.43,
+      "R_total": 47.1,
+      "desvio_R": 1.94,
+      "peor_caida_R": -20.1,
+      "R_total_sobre_caida": 2.35,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 31.1,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -6.0,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "invertida_R_medio": -0.223,
+     "por_anio": {
+      "2019": 9.0,
+      "2020": 34.6,
+      "2021": 3.6,
+      "2022": 13.4,
+      "2023": -1.4,
+      "2024": -7.2
+     },
+     "por_lado": {
+      "compras": 0.156,
+      "ventas": 0.265
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.005,
+      "ic95_R": [
+       -0.052,
+       0.041
+      ],
+      "dif_meses_pos_pp": 0.0,
+      "ic95_meses_pp": [
+       -5.4,
+       5.4
+      ],
+      "mejoran": 12,
+      "empeoran": 12
+     }
+    },
+    "be2R_pesimista": {
+     "exness_2pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 28.5,
+      "RB": 3.24,
+      "equilibrio_pct": 23.6,
+      "R_medio": 0.181,
+      "t": 1.57,
+      "R_total": 52.0,
+      "desvio_R": 1.95,
+      "peor_caida_R": -18.6,
+      "R_total_sobre_caida": 2.8,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 31.9,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -6.0,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "perp_10pb": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 28.5,
+      "RB": 3.09,
+      "equilibrio_pct": 24.5,
+      "R_medio": 0.148,
+      "t": 1.29,
+      "R_total": 42.8,
+      "desvio_R": 1.95,
+      "peor_caida_R": -21.9,
+      "R_total_sobre_caida": 1.95,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 31.1,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 40.9,
+      "peor_mes_R": -6.2,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "exness_swap20": {
+      "n": 288,
+      "por_semana": 1.03,
+      "aciertos_pct": 28.5,
+      "RB": 3.16,
+      "equilibrio_pct": 24.0,
+      "R_medio": 0.164,
+      "t": 1.43,
+      "R_total": 47.1,
+      "desvio_R": 1.94,
+      "peor_caida_R": -20.1,
+      "R_total_sobre_caida": 2.35,
+      "peor_racha": 14,
+      "racha_sin_ganar_menos_0.5R": 9,
+      "semanas_pos_pct": 31.1,
+      "meses_pos_pct": 41.1,
+      "meses_pos_pct_contando_vacios": 35.4,
+      "trimestres_pos_pct": 45.5,
+      "peor_mes_R": -6.0,
+      "n_meses": 56,
+      "meses_pos": 23
+     },
+     "invertida_R_medio": -0.232,
+     "por_anio": {
+      "2019": 9.0,
+      "2020": 34.6,
+      "2021": 3.6,
+      "2022": 13.4,
+      "2023": -1.4,
+      "2024": -7.2
+     },
+     "por_lado": {
+      "compras": 0.156,
+      "ventas": 0.265
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.005,
+      "ic95_R": [
+       -0.052,
+       0.04
+      ],
+      "dif_meses_pos_pp": 0.0,
+      "ic95_meses_pp": [
+       -5.4,
+       5.4
+      ],
+      "mejoran": 12,
+      "empeoran": 12
+     }
+    },
+    "recorrido": {
+     "llegan_2R": 85,
+     "pct": 29.5,
+     "de_esas_5R": 28,
+     "de_esas_stop": 12,
+     "de_esas_tiempo": 45,
+     "de_esas_R_bruto_medio_final": 2.57,
+     "de_esas_tiempo_R_medio": 2.01
+    }
+   },
+   "validacion": {
+    "unica5R": {
+     "exness_2pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 37.7,
+      "RB": 2.77,
+      "equilibrio_pct": 26.5,
+      "R_medio": 0.406,
+      "t": 2.05,
+      "R_total": 46.2,
+      "desvio_R": 2.11,
+      "peor_caida_R": -12.4,
+      "R_total_sobre_caida": 3.72,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 37.8,
+      "meses_pos_pct": 47.6,
+      "meses_pos_pct_contando_vacios": 33.3,
+      "trimestres_pos_pct": 70.0,
+      "peor_mes_R": -4.0,
+      "n_meses": 21,
+      "meses_pos": 10
+     },
+     "perp_10pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 37.7,
+      "RB": 2.65,
+      "equilibrio_pct": 27.4,
+      "R_medio": 0.374,
+      "t": 1.89,
+      "R_total": 42.6,
+      "desvio_R": 2.11,
+      "peor_caida_R": -13.0,
+      "R_total_sobre_caida": 3.29,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 37.8,
+      "meses_pos_pct": 47.6,
+      "meses_pos_pct_contando_vacios": 33.3,
+      "trimestres_pos_pct": 70.0,
+      "peor_mes_R": -4.2,
+      "n_meses": 21,
+      "meses_pos": 10
+     },
+     "exness_swap20": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 37.7,
+      "RB": 2.7,
+      "equilibrio_pct": 27.0,
+      "R_medio": 0.384,
+      "t": 1.96,
+      "R_total": 43.8,
+      "desvio_R": 2.1,
+      "peor_caida_R": -12.7,
+      "R_total_sobre_caida": 3.45,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 37.8,
+      "meses_pos_pct": 47.6,
+      "meses_pos_pct_contando_vacios": 33.3,
+      "trimestres_pos_pct": 70.0,
+      "peor_mes_R": -4.1,
+      "n_meses": 21,
+      "meses_pos": 10
+     },
+     "invertida_R_medio": -0.249,
+     "por_anio": {
+      "2024": 6.2,
+      "2025": 16.6,
+      "2026": 23.4
+     },
+     "por_lado": {
+      "compras": 0.237,
+      "ventas": 0.528
+     }
+    },
+    "mitad2R": {
+     "exness_2pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 39.5,
+      "RB": 2.25,
+      "equilibrio_pct": 30.8,
+      "R_medio": 0.275,
+      "t": 1.73,
+      "R_total": 31.3,
+      "desvio_R": 1.69,
+      "peor_caida_R": -11.9,
+      "R_total_sobre_caida": 2.63,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 40.0,
+      "meses_pos_pct": 52.4,
+      "meses_pos_pct_contando_vacios": 36.7,
+      "trimestres_pos_pct": 70.0,
+      "peor_mes_R": -4.0,
+      "n_meses": 21,
+      "meses_pos": 11
+     },
+     "perp_10pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 39.5,
+      "RB": 2.15,
+      "equilibrio_pct": 31.8,
+      "R_medio": 0.243,
+      "t": 1.53,
+      "R_total": 27.7,
+      "desvio_R": 1.69,
+      "peor_caida_R": -12.5,
+      "R_total_sobre_caida": 2.22,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 40.0,
+      "meses_pos_pct": 52.4,
+      "meses_pos_pct_contando_vacios": 36.7,
+      "trimestres_pos_pct": 70.0,
+      "peor_mes_R": -4.2,
+      "n_meses": 21,
+      "meses_pos": 11
+     },
+     "exness_swap20": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 39.5,
+      "RB": 2.2,
+      "equilibrio_pct": 31.2,
+      "R_medio": 0.258,
+      "t": 1.64,
+      "R_total": 29.4,
+      "desvio_R": 1.69,
+      "peor_caida_R": -12.1,
+      "R_total_sobre_caida": 2.42,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 40.0,
+      "meses_pos_pct": 52.4,
+      "meses_pos_pct_contando_vacios": 36.7,
+      "trimestres_pos_pct": 70.0,
+      "peor_mes_R": -4.1,
+      "n_meses": 21,
+      "meses_pos": 11
+     },
+     "invertida_R_medio": -0.241,
+     "por_anio": {
+      "2024": 1.4,
+      "2025": 13.6,
+      "2026": 16.3
+     },
+     "por_lado": {
+      "compras": 0.092,
+      "ventas": 0.408
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.131,
+      "ic95_R": [
+       -0.266,
+       -0.008
+      ],
+      "dif_meses_pos_pp": 4.8,
+      "ic95_meses_pp": [
+       0.0,
+       14.3
+      ],
+      "mejoran": 18,
+      "empeoran": 23
+     }
+    },
+    "be2R": {
+     "exness_2pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 31.6,
+      "RB": 3.37,
+      "equilibrio_pct": 22.9,
+      "R_medio": 0.326,
+      "t": 1.7,
+      "R_total": 37.2,
+      "desvio_R": 2.05,
+      "peor_caida_R": -12.4,
+      "R_total_sobre_caida": 2.99,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 33.3,
+      "meses_pos_pct": 42.9,
+      "meses_pos_pct_contando_vacios": 30.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -4.0,
+      "n_meses": 21,
+      "meses_pos": 9
+     },
+     "perp_10pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 31.6,
+      "RB": 3.21,
+      "equilibrio_pct": 23.8,
+      "R_medio": 0.294,
+      "t": 1.53,
+      "R_total": 33.5,
+      "desvio_R": 2.05,
+      "peor_caida_R": -13.0,
+      "R_total_sobre_caida": 2.59,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 33.3,
+      "meses_pos_pct": 42.9,
+      "meses_pos_pct_contando_vacios": 30.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -4.2,
+      "n_meses": 21,
+      "meses_pos": 9
+     },
+     "exness_swap20": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 31.6,
+      "RB": 3.28,
+      "equilibrio_pct": 23.4,
+      "R_medio": 0.307,
+      "t": 1.61,
+      "R_total": 35.0,
+      "desvio_R": 2.04,
+      "peor_caida_R": -12.7,
+      "R_total_sobre_caida": 2.75,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 33.3,
+      "meses_pos_pct": 42.9,
+      "meses_pos_pct_contando_vacios": 30.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -4.1,
+      "n_meses": 21,
+      "meses_pos": 9
+     },
+     "invertida_R_medio": -0.234,
+     "por_anio": {
+      "2024": 3.0,
+      "2025": 16.0,
+      "2026": 18.2
+     },
+     "por_lado": {
+      "compras": 0.066,
+      "ventas": 0.515
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.08,
+      "ic95_R": [
+       -0.201,
+       -0.002
+      ],
+      "dif_meses_pos_pp": -4.8,
+      "ic95_meses_pp": [
+       -14.3,
+       0.0
+      ],
+      "mejoran": 2,
+      "empeoran": 7
+     }
+    },
+    "be2R_pesimista": {
+     "exness_2pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 31.6,
+      "RB": 3.37,
+      "equilibrio_pct": 22.9,
+      "R_medio": 0.326,
+      "t": 1.7,
+      "R_total": 37.2,
+      "desvio_R": 2.05,
+      "peor_caida_R": -12.4,
+      "R_total_sobre_caida": 2.99,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 33.3,
+      "meses_pos_pct": 42.9,
+      "meses_pos_pct_contando_vacios": 30.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -4.0,
+      "n_meses": 21,
+      "meses_pos": 9
+     },
+     "perp_10pb": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 31.6,
+      "RB": 3.21,
+      "equilibrio_pct": 23.8,
+      "R_medio": 0.294,
+      "t": 1.53,
+      "R_total": 33.5,
+      "desvio_R": 2.05,
+      "peor_caida_R": -13.0,
+      "R_total_sobre_caida": 2.59,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 33.3,
+      "meses_pos_pct": 42.9,
+      "meses_pos_pct_contando_vacios": 30.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -4.2,
+      "n_meses": 21,
+      "meses_pos": 9
+     },
+     "exness_swap20": {
+      "n": 114,
+      "por_semana": 0.9,
+      "aciertos_pct": 31.6,
+      "RB": 3.28,
+      "equilibrio_pct": 23.4,
+      "R_medio": 0.307,
+      "t": 1.61,
+      "R_total": 35.0,
+      "desvio_R": 2.04,
+      "peor_caida_R": -12.7,
+      "R_total_sobre_caida": 2.75,
+      "peor_racha": 10,
+      "racha_sin_ganar_menos_0.5R": 10,
+      "semanas_pos_pct": 33.3,
+      "meses_pos_pct": 42.9,
+      "meses_pos_pct_contando_vacios": 30.0,
+      "trimestres_pos_pct": 60.0,
+      "peor_mes_R": -4.1,
+      "n_meses": 21,
+      "meses_pos": 9
+     },
+     "invertida_R_medio": -0.234,
+     "por_anio": {
+      "2024": 3.0,
+      "2025": 16.0,
+      "2026": 18.2
+     },
+     "por_lado": {
+      "compras": 0.066,
+      "ventas": 0.515
+     },
+     "contra_unica": {
+      "dif_R_medio": -0.08,
+      "ic95_R": [
+       -0.196,
+       -0.004
+      ],
+      "dif_meses_pos_pp": -4.8,
+      "ic95_meses_pp": [
+       -14.3,
+       0.0
+      ],
+      "mejoran": 2,
+      "empeoran": 7
+     }
+    },
+    "recorrido": {
+     "llegan_2R": 41,
+     "pct": 36.0,
+     "de_esas_5R": 15,
+     "de_esas_stop": 1,
+     "de_esas_tiempo": 25,
+     "de_esas_R_bruto_medio_final": 2.73,
+     "de_esas_tiempo_R_medio": 1.51
+    }
+   }
+  }
+ }
+}

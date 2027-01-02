@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:30Z",
+ "actualizado": "2027-01-02T00:31Z",
  "activo": "btc",
  "nombre": "BTC/USDT",
  "desde": "2026-11-30",
@@ -1464,10 +1464,10 @@
    "sl": 51011.82,
    "tp1": 49274.99,
    "orden": {
-    "resultado": "esperando"
+    "resultado": "no entró"
    },
    "rechazo": {
-    "resultado": "esperando"
+    "resultado": "no entró"
    }
   },
   {
@@ -1481,6 +1481,34 @@
    "entrada": 49274.99,
    "sl": 48955.73,
    "tp1": 50692.56,
+   "orden": {
+    "entrada_real": 49274.99,
+    "hora_entrada": "2027-01-01T00:30Z",
+    "resultado": "stop",
+    "salida": 48955.73,
+    "hora_salida": "2027-01-01T14:30Z",
+    "r": -1.0
+   },
+   "rechazo": {
+    "entrada_real": 49279.47,
+    "hora_entrada": "2027-01-01T01:00Z",
+    "resultado": "stop",
+    "salida": 48955.73,
+    "hora_salida": "2027-01-01T14:30Z",
+    "r": -1.0
+   }
+  },
+  {
+   "fecha": "2027-01-02",
+   "publicado": "2027-01-02T00:28Z",
+   "lado": "venta",
+   "nota": "B",
+   "puntos": 66,
+   "mejor": false,
+   "a_favor": true,
+   "entrada": 47705.97,
+   "sl": 48043.05,
+   "tp1": 47200.35,
    "orden": {
     "resultado": "esperando"
    },

@@ -138,12 +138,16 @@
    {
     "fecha": "2026-12-31",
     "bruto_pb": 52.9
+   },
+   {
+    "fecha": "2027-01-01",
+    "bruto_pb": -307.3
    }
   ],
   "nota": "Se mide como filtro: ¿sigue positivo en bruto? Al 30-12 llegó a 33 casos: media +2,5 pb, mediana −4,1, positivos 48 %, t 0,1. No lo confirma ni lo descarta (la vol de diciembre es muy alta); no pasa a firme. 16-12 corregido el 31-12 (56,9 → 29,2: no coincidía con las velas de 1 h de Binance).",
-  "n": 34,
-  "media_bruta_pb": 4.0,
-  "actualizado": "2027-01-01"
+  "n": 35,
+  "media_bruta_pb": -4.9,
+  "actualizado": "2027-01-02"
  },
  "planes": {
   "2026-11-29": {
@@ -168,11 +172,11 @@
   },
   "resumen_por_nota": {
    "desde": "2026-11-30",
-   "A": "15 entradas A con rechazo: 3 TP, 12 SL; −9,95R (compras A 2: 1 TP, 1 SL, −0,66R; ventas A 13: 2 TP, 11 SL, −9,29R; incluye las marcadas 'no operar')",
+   "A": "16 entradas A con rechazo: 3 TP, 13 SL; −10,95R (compras A 3: 1 TP, 2 SL, −1,66R; ventas A 13: 2 TP, 11 SL, −9,29R; incluye las marcadas 'no operar')",
    "B": "16 entradas B: 7 TP, 9 SL; −0,66R (ventas B 6: 4 TP, 2 SL, +2,14R, no operar desde el 27-12; compras B 10: 3 TP, 7 SL, −2,80R)",
    "C": "2 entradas (no operar): 2 TP; +2,35R (compra +1,10R, venta +1,25R)",
    "nota": "Con rechazo en 15 m (resultados_plan.py), R antes de costos. Muestra chica: las ventas B ganan en vivo pero pierden en la historia de los dos tramos (estudio 28-12), así que siguen sin habilitar. El plan sigue siendo mapa, no sistema.",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   "2026-12-03": {
    "venta": "nota A: con rechazo en 15 m, TP1 (caída del 13 %): +1,43R (con orden límite +2,06R)",
@@ -450,6 +454,28 @@
     }
    ],
    "resumen": "Subió a 51.692 a la 01 UTC y cayó a 48.874 a las 16 UTC: atravesó la zona de compra sin rechazo, así que no hubo operación. B027/B032 compra −1R. B042 sin casos (la ruptura del máximo de 20 días iba contra la SMA 200). Acumulado con rechazo desde el 30-11, sin cambios: A 15 (3 TP, 12 SL) −9,95R —compras A 2, −0,66R; ventas A 13, −9,29R—; B 16 (7 TP, 9 SL) −0,66R —ventas B 6, +2,14R; compras B 10, −2,80R—; C 2 (2 TP) +2,35R."
+  },
+  "2027-01-01": {
+   "sesgo": "neutral",
+   "operaciones": [
+    {
+     "lado": "venta",
+     "nota": "B",
+     "marcada": "no operar",
+     "entrada": 50692.56,
+     "resultado_rechazo": "no entró",
+     "resultado_orden": "no entró"
+    },
+    {
+     "lado": "compra",
+     "nota": "A",
+     "marcada": "la mejor; solo con rechazo y mitad de tamaño",
+     "entrada": 49274.99,
+     "resultado_rechazo": "stop −1,00R (entró 49.279,47 a la 01:00 UTC, salió 48.955,73 a las 14:30 UTC)",
+     "resultado_orden": "stop −1,00R"
+    }
+   ],
+   "resumen": "La compra A entró a la 01 UTC, subió hasta 49.657 (+1,17R) y salió por stop a las 14:30 UTC con la bajada a 48.611; después BTC cayó a 47.022. B027/B032 anulada. B042 sin casos. Acumulado con rechazo desde el 30-11: A 16 (3 TP, 13 SL) −10,95R —compras A 3 (1 TP, 2 SL) −1,66R, ventas A 13 (2 TP, 11 SL) −9,29R—; B 16 (7 TP, 9 SL) −0,66R —ventas B 6 (4 TP, 2 SL) +2,14R, compras B 10 (3 TP, 7 SL) −2,80R—; C 2 (2 TP) +2,35R."
   }
  },
  "B019": {
@@ -707,11 +733,20 @@
     "resultado": "salida 24 UTC a 49383",
     "bruto_pb": 212.7,
     "nota": "Rango 13-14 UTC 50.456–51.235; rompió abajo a las 15 UTC."
+   },
+   {
+    "fecha": "2027-01-01",
+    "lado": "corto",
+    "entrada": 48611.0,
+    "stop": 49600.0,
+    "resultado": "salida 24 UTC a 47381",
+    "bruto_pb": 253.0,
+    "nota": "Rango 13-14 UTC 48.611–49.600; rompió abajo a las 21 UTC."
    }
   ],
-  "n": 28,
-  "actualizado": "2027-01-01",
-  "media_bruta_pb": -62.0
+  "n": 29,
+  "actualizado": "2027-01-02",
+  "media_bruta_pb": -51.1
  },
  "B021": {
   "idea": "Tras subir (o caer) > 2,5 ATR(14) diarios en 3 días (velas de 4 h), seguir el movimiento 24 h. Rechazada el 06-12 (validación no significativa); se cuentan los casos nuevos de subida (la variante elegida) y de caída.",
@@ -832,12 +867,17 @@
     "fecha": "2026-12-31",
     "ret_00_20_pb": -131.5,
     "bruto_pb": 52.9
+   },
+   {
+    "fecha": "2027-01-01",
+    "ret_00_20_pb": -59.4,
+    "bruto_pb": -307.3
    }
   ],
-  "n": 11,
+  "n": 12,
   "nota": "Si tras 30 casos no supera a la franja sin filtro, se descarta. El 09-12 no cuenta (00→20 UTC +528 pb, día alcista). El 12-12 no cuenta (00→20 UTC +174 pb). 17, 18 y 19-12 no cuentan (00→20 UTC +420, +209 y +259 pb: días alcistas).",
-  "media_bruta_pb": -34.3,
-  "actualizado": "2027-01-01"
+  "media_bruta_pb": -57.1,
+  "actualizado": "2027-01-02"
  },
  "B027": {
   "idea": "B027 (rechazada el 12-12, pista): orden stop en el extremo de ayer en la dirección del retorno de 20 días; stop 0,5 ATR14 diario; objetivo 5R; máx. 48 h. Se cuentan los casos nuevos en R antes de costos.",
@@ -1018,12 +1058,20 @@
     "entrada": 51691.63,
     "stop": 50581.82,
     "objetivo": 57240.69,
-    "resultado": "pendiente: orden stop de compra válida el 01-01 (UTC); mom20 +5,2 %, ATR14 2.219,62"
+    "resultado": "anulada: el 01-01 no rompió 51.691,63 (máximo 49.657,06)"
+   },
+   {
+    "fecha": "2027-01-02",
+    "lado": "corto",
+    "entrada": 47021.51,
+    "stop": 48139.58,
+    "objetivo": 41431.14,
+    "resultado": "abierta: rompió 47.021,51 en la vela de las 00 UTC del 02-01; mom20 −0,5 %, ATR14 2.236,15"
    }
   ],
-  "n": 21,
-  "nota": "Muestra +0,129R / validación +0,114R netos con Exness, 35 % de aciertos, meses positivos 47 % / 57 %. 72 % de las operaciones pasan la noche: restar el swap. Tras 30 casos se compara con el backtest. En vivo al 31-12: 9 cerradas (1 ganancia por tiempo, 1 en cero, 7 stops), −5,52R bruto total; 11 anuladas (hasta el 29-12); 01-01 pendiente (compra al romper 51.691,63). T7 no se aplica. Estudio de robustez 31-12: 12/12 vecinos positivos pero débiles (t máx. 2,2 / 1,8) y casi toda la ventaja está cuando el nivel coincide con el de B042.",
-  "actualizado": "2027-01-01",
+  "n": 22,
+  "nota": "Muestra +0,129R / validación +0,114R netos con Exness, 35 % de aciertos, meses positivos 47 % / 57 %. 72 % de las operaciones pasan la noche: restar el swap. Tras 30 casos se compara con el backtest. En vivo al 01-01: 9 cerradas (1 ganancia por tiempo, 1 en cero, 7 stops), −5,52R bruto total; 12 anuladas (la última, la del 01-01); 02-01 abierta (venta al romper 47.021,51). T7 no se aplica. Estudio de robustez 31-12: 12/12 vecinos positivos pero débiles (t máx. 2,2 / 1,8) y casi toda la ventaja está cuando el nivel coincide con el de B042.",
+  "actualizado": "2027-01-02",
   "R_cerradas": [
    1.46,
    0.02,
@@ -1187,13 +1235,22 @@
     "entrada": 51691.63,
     "stop": 50581.82,
     "objetivo": 57240.69,
-    "resultado": "pendiente: orden stop de compra válida el 01-01 (UTC); mom20 +5,2 %, ATR14 2.219,62",
+    "resultado": "anulada: el 01-01 no rompió 51.691,63 (máximo 49.657,06)",
     "ratio_atr5_60": 0.67
+   },
+   {
+    "fecha": "2027-01-02",
+    "lado": "corto",
+    "entrada": 47021.51,
+    "stop": 48139.58,
+    "objetivo": 41431.14,
+    "resultado": "abierta: rompió 47.021,51 en la vela de las 00 UTC del 02-01; mom20 −0,5 %, ATR14 2.236,15",
+    "ratio_atr5_60": 0.74
    }
   ],
-  "n": 16,
+  "n": 17,
   "nota": "Muestra +0,277R / validación +0,114R netos Exness (t 3,3 / 1,0), aciertos 38,6 / 35,7 % (equilibrio 29 / 32 %), meses + 52 / 57 %. Tras 30 casos comparar con B027 sin filtro; si no lo supera, el filtro se descarta.",
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "R_cerradas": [
    -1.0,
    -1.0,
@@ -1214,14 +1271,14 @@
    "R_exness_total": 0
   },
   "hoy": {
-   "dia": "2027-01-01",
-   "precio": 49382.95,
-   "ultima_vela_utc": "2026-12-31 23:00",
+   "dia": "2027-01-02",
+   "precio": 47381.01,
+   "ultima_vela_utc": "2027-01-01 23:00",
    "maximo_20d": 51691.63,
    "minimo_20d": 42507.0,
-   "sma200_d": 68075.11,
+   "sma200_d": 67980.38,
    "permitido": "solo ventas (cierre de ayer bajo la SMA 200)",
-   "stop_distancia": 1109.81
+   "stop_distancia": 1118.07
   }
  },
  "B042_ETH": {
@@ -1235,14 +1292,14 @@
    "R_exness_total": 0
   },
   "hoy": {
-   "dia": "2027-01-01",
-   "precio": 1599.62,
-   "ultima_vela_utc": "2026-12-31 23:00",
+   "dia": "2027-01-02",
+   "precio": 1550.28,
+   "ultima_vela_utc": "2027-01-01 23:00",
    "maximo_20d": 1659.9,
    "minimo_20d": 1304.55,
-   "sma200_d": 2034.12,
+   "sma200_d": 2032.89,
    "permitido": "solo ventas (cierre de ayer bajo la SMA 200)",
-   "stop_distancia": 38.64
+   "stop_distancia": 37.29
   }
  }
 }
