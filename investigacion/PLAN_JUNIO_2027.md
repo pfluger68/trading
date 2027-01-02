@@ -44,6 +44,17 @@ Estos criterios se fijan **hoy**, antes de ver los resultados, para que la decis
    así que si B042 se habilita, BTC y ETH comparten el riesgo de una sola regla. Antes hay que medir el costo real
    de ETH en la demo de Exness.
 
+### Aclaraciones (acordadas el 2-1-2027)
+
+No cambian los criterios ni las reglas de los seguimientos; solo fijan cómo se cuentan y se informan los casos.
+
+- **Casos de B042 (criterio 1):** los 30 casos se cuentan solo con BTC. Los de B042 en ETH no suman para esos 30: se
+  informan aparte, como evidencia de apoyo. Así se lee lo de "juntar casos" de la tabla y del punto 9. Si en junio BTC no
+  llegó a 30, B042 no pasa a real todavía y se sigue midiendo.
+- **H029 con el oro cerrado:** H029 se mide con PAXG, que cotiza siempre, y a veces entra cuando el oro está cerrado en
+  Exness. En junio se informa el resultado con y sin esos casos, que no se habrían podido operar. Al 1-1-2027 son 2 de 7
+  (24-12 y 26-12), −1,75 R en total. La regla y el medidor siguen igual.
+
 Lo que no cumpla todo sigue en estudio o se descarta. Nada se habilita por pocas operaciones ganadoras.
 
 ## Si algo pasa
